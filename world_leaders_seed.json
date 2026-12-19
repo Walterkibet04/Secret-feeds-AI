@@ -1,0 +1,4151 @@
+{
+ "fetched_at": "2026-12-19T07:25:35+00:00",
+ "source": "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government",
+ "countries": [
+  {
+   "country": "Afghanistan",
+   "iso": "AF",
+   "adjective": "Afghan",
+   "demonyms": [
+    "Afghan"
+   ],
+   "capitals": [
+    "Kabul"
+   ],
+   "leaders": [
+    {
+     "office": "Supreme Leader",
+     "name": "Hibatullah Akhundzada"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Hasan Akhund"
+    }
+   ]
+  },
+  {
+   "country": "Albania",
+   "iso": "AL",
+   "adjective": "Albanian",
+   "demonyms": [
+    "Albanian"
+   ],
+   "capitals": [
+    "Tirana"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Bajram Begaj"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Edi Rama"
+    }
+   ]
+  },
+  {
+   "country": "Algeria",
+   "iso": "DZ",
+   "adjective": "Algerian",
+   "demonyms": [
+    "Algerian"
+   ],
+   "capitals": [
+    "Algiers"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Abdelmadjid Tebboune"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Sifi Ghrieb"
+    }
+   ]
+  },
+  {
+   "country": "Andorra",
+   "iso": "AD",
+   "adjective": "Andorran",
+   "demonyms": [
+    "Andorran"
+   ],
+   "capitals": [
+    "Andorra la Vella"
+   ],
+   "leaders": [
+    {
+     "office": "Episcopal Co-Prince",
+     "name": "Josep-Lluís Serrano Pentinat"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Xavier Espot Zamora"
+    },
+    {
+     "office": "French Co-Prince",
+     "name": "Emmanuel Macron"
+    }
+   ]
+  },
+  {
+   "country": "Angola",
+   "iso": "AO",
+   "adjective": "Angolan",
+   "demonyms": [
+    "Angolan"
+   ],
+   "capitals": [
+    "Luanda"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "João Lourenço"
+    }
+   ]
+  },
+  {
+   "country": "Antigua and Barbuda",
+   "iso": "AG",
+   "adjective": "Antiguan",
+   "demonyms": [
+    "Antiguan",
+    "Barbudan"
+   ],
+   "capitals": [
+    "St. John's"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Charles III"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Gaston Browne"
+    }
+   ]
+  },
+  {
+   "country": "Argentina",
+   "iso": "AR",
+   "adjective": "Argentine",
+   "demonyms": [
+    "Argentine",
+    "Argentinian"
+   ],
+   "capitals": [
+    "Buenos Aires"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Javier Milei"
+    }
+   ]
+  },
+  {
+   "country": "Armenia",
+   "iso": "AM",
+   "adjective": "Armenian",
+   "demonyms": [
+    "Armenian"
+   ],
+   "capitals": [
+    "Yerevan"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Vahagn Khachaturyan"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Nikol Pashinyan"
+    }
+   ]
+  },
+  {
+   "country": "Australia",
+   "iso": "AU",
+   "adjective": "Australian",
+   "demonyms": [
+    "Australian",
+    "Aussie"
+   ],
+   "capitals": [
+    "Canberra"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Charles III"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Anthony Albanese"
+    }
+   ]
+  },
+  {
+   "country": "Austria",
+   "iso": "AT",
+   "adjective": "Austrian",
+   "demonyms": [
+    "Austrian"
+   ],
+   "capitals": [
+    "Vienna"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Alexander Van der Bellen"
+    },
+    {
+     "office": "Chancellor",
+     "name": "Christian Stocker"
+    }
+   ]
+  },
+  {
+   "country": "Azerbaijan",
+   "iso": "AZ",
+   "adjective": "Azerbaijani",
+   "demonyms": [
+    "Azerbaijani",
+    "Azeri"
+   ],
+   "capitals": [
+    "Baku"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Ilham Aliyev"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Ali Asadov"
+    }
+   ]
+  },
+  {
+   "country": "Bahamas",
+   "iso": "BS",
+   "adjective": "Bahamian",
+   "demonyms": [
+    "Bahamian"
+   ],
+   "capitals": [
+    "Nassau"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Charles III"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Philip Davis"
+    }
+   ]
+  },
+  {
+   "country": "Bahrain",
+   "iso": "BH",
+   "adjective": "Bahraini",
+   "demonyms": [
+    "Bahraini"
+   ],
+   "capitals": [
+    "Manama"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Hamad bin Isa Al Khalifa"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Salman bin Hamad Al Khalifa"
+    }
+   ]
+  },
+  {
+   "country": "Bangladesh",
+   "iso": "BD",
+   "adjective": "Bangladeshi",
+   "demonyms": [
+    "Bangladeshi"
+   ],
+   "capitals": [
+    "Dhaka"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Mirza Fakhrul Islam Alamgir"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Tarique Rahman"
+    }
+   ]
+  },
+  {
+   "country": "Barbados",
+   "iso": "BB",
+   "adjective": "Barbadian",
+   "demonyms": [
+    "Barbadian"
+   ],
+   "capitals": [
+    "Bridgetown"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Jeffrey Bostic"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Mia Mottley"
+    }
+   ]
+  },
+  {
+   "country": "Belarus",
+   "iso": "BY",
+   "adjective": "Belarusian",
+   "demonyms": [
+    "Belarusian"
+   ],
+   "capitals": [
+    "Minsk"
+   ],
+   "leaders": [
+    {
+     "office": "Chairman of the All-Belarusian People's Assembly",
+     "name": "Alexander Lukashenko"
+    },
+    {
+     "office": "President",
+     "name": "Alexander Lukashenko"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Alexander Turchin"
+    }
+   ]
+  },
+  {
+   "country": "Belgium",
+   "iso": "BE",
+   "adjective": "Belgian",
+   "demonyms": [
+    "Belgian"
+   ],
+   "capitals": [
+    "Brussels"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Philippe"
+    },
+    {
+     "office": "Caretaker Prime Minister",
+     "name": "Bart De Wever"
+    }
+   ]
+  },
+  {
+   "country": "Belize",
+   "iso": "BZ",
+   "adjective": "Belizean",
+   "demonyms": [
+    "Belizean"
+   ],
+   "capitals": [
+    "Belmopan"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Charles III"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Johnny Briceño"
+    }
+   ]
+  },
+  {
+   "country": "Benin",
+   "iso": "BJ",
+   "adjective": "Beninese",
+   "demonyms": [
+    "Beninese"
+   ],
+   "capitals": [
+    "Porto-Novo",
+    "Cotonou"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Romuald Wadagni"
+    }
+   ]
+  },
+  {
+   "country": "Bhutan",
+   "iso": "BT",
+   "adjective": "Bhutanese",
+   "demonyms": [
+    "Bhutanese"
+   ],
+   "capitals": [
+    "Thimphu"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Jigme Khesar Namgyel Wangchuck"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Tshering Tobgay"
+    }
+   ]
+  },
+  {
+   "country": "Bolivia",
+   "iso": "BO",
+   "adjective": "Bolivian",
+   "demonyms": [
+    "Bolivian"
+   ],
+   "capitals": [
+    "La Paz",
+    "Sucre"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Rodrigo Paz"
+    }
+   ]
+  },
+  {
+   "country": "Bosnia and Herzegovina",
+   "iso": "BA",
+   "adjective": "Bosnian",
+   "demonyms": [
+    "Herzegovinian",
+    "Bosnian"
+   ],
+   "capitals": [
+    "Sarajevo"
+   ],
+   "leaders": [
+    {
+     "office": "Chairwoman of the Council of Ministers",
+     "name": "Borjana Krišto"
+    }
+   ]
+  },
+  {
+   "country": "Botswana",
+   "iso": "BW",
+   "adjective": "",
+   "demonyms": [
+    "Botswanan",
+    "Batswana",
+    "Motswana"
+   ],
+   "capitals": [
+    "Gaborone"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Duma Boko"
+    }
+   ]
+  },
+  {
+   "country": "Brazil",
+   "iso": "BR",
+   "adjective": "Brazilian",
+   "demonyms": [
+    "Brazilian"
+   ],
+   "capitals": [
+    "Brasília",
+    "Rio de Janeiro"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Luiz Inácio Lula da Silva"
+    }
+   ]
+  },
+  {
+   "country": "Brunei",
+   "iso": "BN",
+   "adjective": "",
+   "demonyms": [
+    "Bruneian"
+   ],
+   "capitals": [
+    "Bandar Seri Begawan"
+   ],
+   "leaders": [
+    {
+     "office": "Sultan",
+     "name": "Hassanal Bolkiah"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Hassanal Bolkiah"
+    }
+   ]
+  },
+  {
+   "country": "Bulgaria",
+   "iso": "BG",
+   "adjective": "Bulgarian",
+   "demonyms": [
+    "Bulgarian"
+   ],
+   "capitals": [
+    "Sofia"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Iliana Iotova"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Rumen Radev"
+    }
+   ]
+  },
+  {
+   "country": "Burkina Faso",
+   "iso": "BF",
+   "adjective": "Burkinabe",
+   "demonyms": [
+    "Burkinabe"
+   ],
+   "capitals": [
+    "Ouagadougou"
+   ],
+   "leaders": [
+    {
+     "office": "President of the Patriotic Movement for Safeguard and Restoration",
+     "name": "Ibrahim Traoré"
+    },
+    {
+     "office": "Interim President",
+     "name": "Ibrahim Traoré"
+    },
+    {
+     "office": "Interim Prime Minister",
+     "name": "Jean Emmanuel Ouédraogo"
+    }
+   ]
+  },
+  {
+   "country": "Burundi",
+   "iso": "BI",
+   "adjective": "Burundian",
+   "demonyms": [
+    "Burundian"
+   ],
+   "capitals": [
+    "Gitega",
+    "Bujumbura"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Évariste Ndayishimiye"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Nestor Ntahontuye"
+    }
+   ]
+  },
+  {
+   "country": "Cambodia",
+   "iso": "KH",
+   "adjective": "Cambodian",
+   "demonyms": [
+    "Cambodian"
+   ],
+   "capitals": [
+    "Phnom Penh"
+   ],
+   "leaders": [
+    {
+     "office": "President of the People's Party",
+     "name": "Hun Sen"
+    },
+    {
+     "office": "King",
+     "name": "Norodom Sihamoni"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Hun Manet"
+    }
+   ]
+  },
+  {
+   "country": "Cameroon",
+   "iso": "CM",
+   "adjective": "Cameroonian",
+   "demonyms": [
+    "Cameroonian"
+   ],
+   "capitals": [
+    "Yaoundé"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Paul Biya"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Joseph Ngute"
+    }
+   ]
+  },
+  {
+   "country": "Canada",
+   "iso": "CA",
+   "adjective": "Canadian",
+   "demonyms": [
+    "Canadian"
+   ],
+   "capitals": [
+    "Ottawa"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Charles III"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Mark Carney"
+    }
+   ]
+  },
+  {
+   "country": "Cape Verde",
+   "iso": "CV",
+   "adjective": "Cape Verdean",
+   "demonyms": [
+    "Cabo Verdean",
+    "Cape Verdean"
+   ],
+   "capitals": [
+    "Praia"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "José Maria Neves"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Francisco Carvalho"
+    }
+   ]
+  },
+  {
+   "country": "Central African Republic",
+   "iso": "CF",
+   "adjective": "",
+   "demonyms": [
+    "Central African"
+   ],
+   "capitals": [
+    "Bangui"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Faustin-Archange Touadéra"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Félix Moloua"
+    }
+   ]
+  },
+  {
+   "country": "Chad",
+   "iso": "TD",
+   "adjective": "Chadian",
+   "demonyms": [
+    "Chadian"
+   ],
+   "capitals": [
+    "N'Djamena"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Mahamat Déby"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Allamaye Halina"
+    }
+   ]
+  },
+  {
+   "country": "Chile",
+   "iso": "CL",
+   "adjective": "Chilean",
+   "demonyms": [
+    "Chilean"
+   ],
+   "capitals": [],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "José Antonio Kast"
+    }
+   ]
+  },
+  {
+   "country": "China",
+   "iso": "CN",
+   "adjective": "Chinese",
+   "demonyms": [
+    "Chinese"
+   ],
+   "capitals": [
+    "Beijing"
+   ],
+   "leaders": [
+    {
+     "office": "General Secretary of the Communist Party",
+     "name": "Xi Jinping"
+    },
+    {
+     "office": "President",
+     "name": "Xi Jinping"
+    },
+    {
+     "office": "Premier",
+     "name": "Li Qiang"
+    }
+   ]
+  },
+  {
+   "country": "Colombia",
+   "iso": "CO",
+   "adjective": "Colombian",
+   "demonyms": [
+    "Colombian"
+   ],
+   "capitals": [
+    "Bogotá"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Abelardo de la Espriella"
+    }
+   ]
+  },
+  {
+   "country": "Comoros",
+   "iso": "KM",
+   "adjective": "",
+   "demonyms": [
+    "Comorian",
+    "Comoran"
+   ],
+   "capitals": [
+    "Moroni"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Azali Assoumani"
+    }
+   ]
+  },
+  {
+   "country": "Democratic Republic of the Congo",
+   "iso": "CD",
+   "adjective": "Congolese",
+   "demonyms": [
+    "Congolese"
+   ],
+   "capitals": [
+    "Kinshasa"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Félix Tshisekedi"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Judith Suminwa"
+    }
+   ]
+  },
+  {
+   "country": "Republic of the Congo",
+   "iso": "CG",
+   "adjective": "Republic of Congo",
+   "demonyms": [
+    "Congolese"
+   ],
+   "capitals": [
+    "Brazzaville"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Denis Sassou Nguesso"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Anatole Collinet Makosso"
+    }
+   ]
+  },
+  {
+   "country": "Costa Rica",
+   "iso": "CR",
+   "adjective": "Costa Rican",
+   "demonyms": [
+    "Costa Rican"
+   ],
+   "capitals": [],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Laura Fernández"
+    }
+   ]
+  },
+  {
+   "country": "Croatia",
+   "iso": "HR",
+   "adjective": "Croatian",
+   "demonyms": [
+    "Croatian",
+    "Croat"
+   ],
+   "capitals": [
+    "Zagreb"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Zoran Milanović"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Andrej Plenković"
+    }
+   ]
+  },
+  {
+   "country": "Cuba",
+   "iso": "CU",
+   "adjective": "Cuban",
+   "demonyms": [
+    "Cuban"
+   ],
+   "capitals": [
+    "Havana"
+   ],
+   "leaders": [
+    {
+     "office": "First Secretary of the Communist Party",
+     "name": "Miguel Díaz-Canel"
+    },
+    {
+     "office": "President",
+     "name": "Miguel Díaz-Canel"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Manuel Marrero Cruz"
+    }
+   ]
+  },
+  {
+   "country": "Cyprus",
+   "iso": "CY",
+   "adjective": "Cypriot",
+   "demonyms": [
+    "Cypriot"
+   ],
+   "capitals": [
+    "Nicosia"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Nikos Christodoulides"
+    }
+   ]
+  },
+  {
+   "country": "Czech Republic",
+   "iso": "CZ",
+   "adjective": "Czech",
+   "demonyms": [
+    "Czech"
+   ],
+   "capitals": [
+    "Prague"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Petr Pavel"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Andrej Babiš"
+    }
+   ]
+  },
+  {
+   "country": "Denmark",
+   "iso": "DK",
+   "adjective": "Danish",
+   "demonyms": [
+    "Danish",
+    "Dane"
+   ],
+   "capitals": [
+    "Copenhagen"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Frederik X"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Mette Frederiksen"
+    }
+   ]
+  },
+  {
+   "country": "Djibouti",
+   "iso": "DJ",
+   "adjective": "Djiboutian",
+   "demonyms": [
+    "Djiboutian"
+   ],
+   "capitals": [],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Ismaïl Omar Guelleh"
+    }
+   ]
+  },
+  {
+   "country": "Dominica",
+   "iso": "DM",
+   "adjective": "",
+   "demonyms": [],
+   "capitals": [
+    "Roseau"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Sylvanie Burton"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Roosevelt Skerrit"
+    }
+   ]
+  },
+  {
+   "country": "Dominican Republic",
+   "iso": "DO",
+   "adjective": "Dominican",
+   "demonyms": [
+    "Dominican"
+   ],
+   "capitals": [
+    "Santo Domingo"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Luis Abinader"
+    }
+   ]
+  },
+  {
+   "country": "Ecuador",
+   "iso": "EC",
+   "adjective": "Ecuadorian",
+   "demonyms": [
+    "Ecuadorian",
+    "Ecuadoran"
+   ],
+   "capitals": [
+    "Quito"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Daniel Noboa"
+    }
+   ]
+  },
+  {
+   "country": "Egypt",
+   "iso": "EG",
+   "adjective": "Egyptian",
+   "demonyms": [
+    "Egyptian"
+   ],
+   "capitals": [
+    "Cairo"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Abdel Fattah el-Sisi"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Mostafa Madbouly"
+    }
+   ]
+  },
+  {
+   "country": "El Salvador",
+   "iso": "SV",
+   "adjective": "Salvadoran",
+   "demonyms": [
+    "Salvadoran"
+   ],
+   "capitals": [
+    "San Salvador"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Nayib Bukele"
+    }
+   ]
+  },
+  {
+   "country": "Equatorial Guinea",
+   "iso": "GQ",
+   "adjective": "",
+   "demonyms": [
+    "Equatorial Guinean",
+    "Equatoguinean"
+   ],
+   "capitals": [
+    "Ciudad de la Paz",
+    "Malabo"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Teodoro Obiang Nguema Mbasogo"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Manuel Osa Nsue Nsua"
+    }
+   ]
+  },
+  {
+   "country": "Eritrea",
+   "iso": "ER",
+   "adjective": "Eritrean",
+   "demonyms": [
+    "Eritrean"
+   ],
+   "capitals": [
+    "Asmara"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Isaias Afwerki"
+    }
+   ]
+  },
+  {
+   "country": "Estonia",
+   "iso": "EE",
+   "adjective": "Estonian",
+   "demonyms": [
+    "Estonian"
+   ],
+   "capitals": [
+    "Tallinn"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Ülle Madise"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Kristen Michal"
+    }
+   ]
+  },
+  {
+   "country": "Eswatini",
+   "iso": "SZ",
+   "adjective": "",
+   "demonyms": [
+    "Swazi"
+   ],
+   "capitals": [
+    "Mbabane",
+    "Lobamba"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Mswati III"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Russell Dlamini"
+    },
+    {
+     "office": "Queen Mother",
+     "name": "Ntfombi"
+    }
+   ]
+  },
+  {
+   "country": "Ethiopia",
+   "iso": "ET",
+   "adjective": "Ethiopian",
+   "demonyms": [
+    "Ethiopian"
+   ],
+   "capitals": [
+    "Addis Ababa"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Taye Atske Selassie"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Abiy Ahmed"
+    }
+   ]
+  },
+  {
+   "country": "Fiji",
+   "iso": "FJ",
+   "adjective": "Fijian",
+   "demonyms": [
+    "Fijian"
+   ],
+   "capitals": [
+    "Suva"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Naiqama Lalabalavu"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Sitiveni Rabuka"
+    }
+   ]
+  },
+  {
+   "country": "Finland",
+   "iso": "FI",
+   "adjective": "Finnish",
+   "demonyms": [
+    "Finn",
+    "Finnish"
+   ],
+   "capitals": [
+    "Helsinki"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Alexander Stubb"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Petteri Orpo"
+    }
+   ]
+  },
+  {
+   "country": "France",
+   "iso": "FR",
+   "adjective": "French",
+   "demonyms": [
+    "French"
+   ],
+   "capitals": [
+    "Paris"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Emmanuel Macron"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Sébastien Lecornu"
+    }
+   ]
+  },
+  {
+   "country": "Gabon",
+   "iso": "GA",
+   "adjective": "Gabonese",
+   "demonyms": [
+    "Gabonese"
+   ],
+   "capitals": [
+    "Libreville"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Brice Oligui Nguema"
+    }
+   ]
+  },
+  {
+   "country": "Gambia",
+   "iso": "GM",
+   "adjective": "Gambian",
+   "demonyms": [
+    "Gambian"
+   ],
+   "capitals": [
+    "Banjul"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Adama Barrow"
+    }
+   ]
+  },
+  {
+   "country": "Georgia",
+   "iso": "GE",
+   "adjective": "Georgian",
+   "demonyms": [
+    "Georgian"
+   ],
+   "capitals": [
+    "Tbilisi"
+   ],
+   "leaders": [
+    {
+     "office": "Honorary Chairman of Georgian Dream",
+     "name": "Bidzina Ivanishvili"
+    },
+    {
+     "office": "President",
+     "name": "Mikheil Kavelashvili"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Irakli Kobakhidze"
+    }
+   ]
+  },
+  {
+   "country": "Germany",
+   "iso": "DE",
+   "adjective": "German",
+   "demonyms": [
+    "German"
+   ],
+   "capitals": [
+    "Berlin"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Frank-Walter Steinmeier"
+    },
+    {
+     "office": "Chancellor",
+     "name": "Friedrich Merz"
+    }
+   ]
+  },
+  {
+   "country": "Ghana",
+   "iso": "GH",
+   "adjective": "Ghanaian",
+   "demonyms": [
+    "Ghanaian"
+   ],
+   "capitals": [
+    "Accra"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "John Mahama"
+    }
+   ]
+  },
+  {
+   "country": "Greece",
+   "iso": "GR",
+   "adjective": "Greek",
+   "demonyms": [
+    "Greek"
+   ],
+   "capitals": [
+    "Athens"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Konstantinos Tasoulas"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Kyriakos Mitsotakis"
+    }
+   ]
+  },
+  {
+   "country": "Grenada",
+   "iso": "GD",
+   "adjective": "Grenadian",
+   "demonyms": [
+    "Grenadian"
+   ],
+   "capitals": [
+    "St. George's"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Charles III"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Dickon Mitchell"
+    }
+   ]
+  },
+  {
+   "country": "Guatemala",
+   "iso": "GT",
+   "adjective": "Guatemalan",
+   "demonyms": [
+    "Guatemalan"
+   ],
+   "capitals": [
+    "Guatemala City"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Bernardo Arévalo"
+    }
+   ]
+  },
+  {
+   "country": "Guinea",
+   "iso": "GN",
+   "adjective": "Guinean",
+   "demonyms": [
+    "Guinean"
+   ],
+   "capitals": [
+    "Conakry"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Mamady Doumbouya"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Bah Oury"
+    }
+   ]
+  },
+  {
+   "country": "Guinea-Bissau",
+   "iso": "GW",
+   "adjective": "",
+   "demonyms": [
+    "Guinea-Bissauan",
+    "Bissau-Guinean"
+   ],
+   "capitals": [
+    "Bissau"
+   ],
+   "leaders": [
+    {
+     "office": "Chief of the High Command",
+     "name": "Horta Inta-A Na Man"
+    },
+    {
+     "office": "Transitional President",
+     "name": "Horta Inta-A Na Man"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Ilídio Vieira Té"
+    }
+   ]
+  },
+  {
+   "country": "Guyana",
+   "iso": "GY",
+   "adjective": "Guyanese",
+   "demonyms": [
+    "Guyanese"
+   ],
+   "capitals": [
+    "Georgetown"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Irfaan Ali"
+    }
+   ]
+  },
+  {
+   "country": "Haiti",
+   "iso": "HT",
+   "adjective": "Haitian",
+   "demonyms": [
+    "Haitian"
+   ],
+   "capitals": [
+    "Port-au-Prince"
+   ],
+   "leaders": [
+    {
+     "office": "Acting Prime Minister",
+     "name": "Alix Didier Fils-Aimé"
+    }
+   ]
+  },
+  {
+   "country": "Honduras",
+   "iso": "HN",
+   "adjective": "Honduran",
+   "demonyms": [
+    "Honduran"
+   ],
+   "capitals": [
+    "Tegucigalpa"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Nasry Asfura"
+    }
+   ]
+  },
+  {
+   "country": "Hungary",
+   "iso": "HU",
+   "adjective": "Hungarian",
+   "demonyms": [
+    "Hungarian"
+   ],
+   "capitals": [
+    "Budapest"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "András Baka"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Péter Magyar"
+    }
+   ]
+  },
+  {
+   "country": "Iceland",
+   "iso": "IS",
+   "adjective": "Icelandic",
+   "demonyms": [
+    "Icelandic",
+    "Icelander"
+   ],
+   "capitals": [
+    "Reykjavík"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Halla Tómasdóttir"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Kristrún Frostadóttir"
+    }
+   ]
+  },
+  {
+   "country": "India",
+   "iso": "IN",
+   "adjective": "Indian",
+   "demonyms": [
+    "Indian"
+   ],
+   "capitals": [
+    "New Delhi",
+    "Delhi",
+    "Mumbai"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Droupadi Murmu"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Narendra Modi"
+    }
+   ]
+  },
+  {
+   "country": "Indonesia",
+   "iso": "ID",
+   "adjective": "Indonesian",
+   "demonyms": [
+    "Indonesian"
+   ],
+   "capitals": [
+    "Jakarta"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Prabowo Subianto"
+    }
+   ]
+  },
+  {
+   "country": "Iran",
+   "iso": "IR",
+   "adjective": "Iranian",
+   "demonyms": [
+    "Iranian"
+   ],
+   "capitals": [
+    "Tehran"
+   ],
+   "leaders": [
+    {
+     "office": "Supreme Leader",
+     "name": "Mojtaba Khamenei"
+    },
+    {
+     "office": "President",
+     "name": "Masoud Pezeshkian"
+    }
+   ]
+  },
+  {
+   "country": "Iraq",
+   "iso": "IQ",
+   "adjective": "Iraqi",
+   "demonyms": [
+    "Iraqi"
+   ],
+   "capitals": [
+    "Baghdad"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Nizar Amidi"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Ali al-Zaidi"
+    }
+   ]
+  },
+  {
+   "country": "Ireland",
+   "iso": "IE",
+   "adjective": "Irish",
+   "demonyms": [
+    "Irish"
+   ],
+   "capitals": [
+    "Dublin"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Catherine Connolly"
+    },
+    {
+     "office": "Taoiseach",
+     "name": "Micheál Martin"
+    }
+   ]
+  },
+  {
+   "country": "Israel",
+   "iso": "IL",
+   "adjective": "Israeli",
+   "demonyms": [
+    "Israeli"
+   ],
+   "capitals": [
+    "Jerusalem",
+    "Tel Aviv"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Isaac Herzog"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Gadi Eisenkot"
+    }
+   ]
+  },
+  {
+   "country": "Italy",
+   "iso": "IT",
+   "adjective": "Italian",
+   "demonyms": [
+    "Italian"
+   ],
+   "capitals": [
+    "Rome"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Sergio Mattarella"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Giorgia Meloni"
+    }
+   ]
+  },
+  {
+   "country": "Ivory Coast",
+   "iso": "CI",
+   "adjective": "Ivorian",
+   "demonyms": [
+    "Ivoirian",
+    "Ivorian"
+   ],
+   "capitals": [
+    "Yamoussoukro",
+    "Abidjan"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Alassane Ouattara"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Robert Beugré Mambé"
+    }
+   ]
+  },
+  {
+   "country": "Jamaica",
+   "iso": "JM",
+   "adjective": "Jamaican",
+   "demonyms": [
+    "Jamaican"
+   ],
+   "capitals": [
+    "Kingston"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Charles III"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Andrew Holness"
+    }
+   ]
+  },
+  {
+   "country": "Japan",
+   "iso": "JP",
+   "adjective": "Japanese",
+   "demonyms": [
+    "Japanese"
+   ],
+   "capitals": [
+    "Tokyo"
+   ],
+   "leaders": [
+    {
+     "office": "Emperor",
+     "name": "Naruhito"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Sanae Takaichi"
+    }
+   ]
+  },
+  {
+   "country": "Jordan",
+   "iso": "JO",
+   "adjective": "Jordanian",
+   "demonyms": [
+    "Jordanian"
+   ],
+   "capitals": [
+    "Amman"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Abdullah II"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Jafar Hassan"
+    }
+   ]
+  },
+  {
+   "country": "Kazakhstan",
+   "iso": "KZ",
+   "adjective": "Kazakh",
+   "demonyms": [
+    "Kazakh",
+    "Kazakhstani"
+   ],
+   "capitals": [
+    "Astana"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Kassym-Jomart Tokayev"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Oljas Bektenov"
+    }
+   ]
+  },
+  {
+   "country": "Kenya",
+   "iso": "KE",
+   "adjective": "Kenyan",
+   "demonyms": [
+    "Kenyan"
+   ],
+   "capitals": [
+    "Nairobi",
+    "Mombasa"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "William Ruto"
+    }
+   ]
+  },
+  {
+   "country": "Kiribati",
+   "iso": "KI",
+   "adjective": "",
+   "demonyms": [
+    "I-Kiribati"
+   ],
+   "capitals": [
+    "South Tarawa",
+    "Tarawa"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Taneti Maamau"
+    }
+   ]
+  },
+  {
+   "country": "Kuwait",
+   "iso": "KW",
+   "adjective": "Kuwaiti",
+   "demonyms": [
+    "Kuwaiti"
+   ],
+   "capitals": [
+    "Kuwait City"
+   ],
+   "leaders": [
+    {
+     "office": "Emir",
+     "name": "Mishal Al-Ahmad Al-Jaber Al-Sabah"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Ahmad Al-Abdullah Al-Sabah"
+    }
+   ]
+  },
+  {
+   "country": "Kyrgyzstan",
+   "iso": "KG",
+   "adjective": "Kyrgyz",
+   "demonyms": [
+    "Kyrgyzstani",
+    "Kyrgyz"
+   ],
+   "capitals": [
+    "Bishkek"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Sadyr Japarov"
+    }
+   ]
+  },
+  {
+   "country": "Laos",
+   "iso": "LA",
+   "adjective": "Laotian",
+   "demonyms": [
+    "Laotian",
+    "Lao"
+   ],
+   "capitals": [
+    "Vientiane"
+   ],
+   "leaders": [
+    {
+     "office": "General Secretary of the People's Revolutionary Party",
+     "name": "Thongloun Sisoulith"
+    },
+    {
+     "office": "President",
+     "name": "Thongloun Sisoulith"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Saleumxay Kommasith"
+    }
+   ]
+  },
+  {
+   "country": "Latvia",
+   "iso": "LV",
+   "adjective": "Latvian",
+   "demonyms": [
+    "Latvian"
+   ],
+   "capitals": [
+    "Riga"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Edgars Rinkēvičs"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Andris Kulbergs"
+    }
+   ]
+  },
+  {
+   "country": "Lebanon",
+   "iso": "LB",
+   "adjective": "Lebanese",
+   "demonyms": [
+    "Lebanese"
+   ],
+   "capitals": [
+    "Beirut"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Joseph Aoun"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Nawaf Salam"
+    }
+   ]
+  },
+  {
+   "country": "Lesotho",
+   "iso": "LS",
+   "adjective": "",
+   "demonyms": [
+    "Basotho",
+    "Mosotho"
+   ],
+   "capitals": [
+    "Maseru"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Letsie III"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Sam Matekane"
+    }
+   ]
+  },
+  {
+   "country": "Liberia",
+   "iso": "LR",
+   "adjective": "Liberian",
+   "demonyms": [
+    "Liberian"
+   ],
+   "capitals": [
+    "Monrovia"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Joseph Boakai"
+    }
+   ]
+  },
+  {
+   "country": "Libya",
+   "iso": "LY",
+   "adjective": "Libyan",
+   "demonyms": [
+    "Libyan"
+   ],
+   "capitals": [
+    "Tripoli"
+   ],
+   "leaders": [
+    {
+     "office": "Chairman of the Presidential Council",
+     "name": "Mohamed al-Menfi"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Abdul Hamid Dbeibeh"
+    }
+   ]
+  },
+  {
+   "country": "Liechtenstein",
+   "iso": "LI",
+   "adjective": "",
+   "demonyms": [
+    "Liechtensteiner"
+   ],
+   "capitals": [
+    "Vaduz"
+   ],
+   "leaders": [
+    {
+     "office": "Prince",
+     "name": "Hans-Adam II"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Brigitte Haas"
+    },
+    {
+     "office": "Regent",
+     "name": "Alois"
+    }
+   ]
+  },
+  {
+   "country": "Lithuania",
+   "iso": "LT",
+   "adjective": "Lithuanian",
+   "demonyms": [
+    "Lithuanian"
+   ],
+   "capitals": [
+    "Vilnius"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Gitanas Nausėda"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Mindaugas Sinkevičius"
+    }
+   ]
+  },
+  {
+   "country": "Luxembourg",
+   "iso": "LU",
+   "adjective": "",
+   "demonyms": [
+    "Luxembourgish",
+    "Luxembourger"
+   ],
+   "capitals": [],
+   "leaders": [
+    {
+     "office": "Grand Duke",
+     "name": "Guillaume V"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Luc Frieden"
+    }
+   ]
+  },
+  {
+   "country": "Madagascar",
+   "iso": "MG",
+   "adjective": "Malagasy",
+   "demonyms": [
+    "Malagasy"
+   ],
+   "capitals": [
+    "Antananarivo"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Michael Randrianirina"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Mamitiana Rajaonarison"
+    }
+   ]
+  },
+  {
+   "country": "Malawi",
+   "iso": "MW",
+   "adjective": "Malawian",
+   "demonyms": [
+    "Malawian"
+   ],
+   "capitals": [
+    "Lilongwe"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Peter Mutharika"
+    }
+   ]
+  },
+  {
+   "country": "Malaysia",
+   "iso": "MY",
+   "adjective": "Malaysian",
+   "demonyms": [
+    "Malaysian"
+   ],
+   "capitals": [
+    "Kuala Lumpur"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Ibrahim Iskandar"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Anwar Ibrahim"
+    }
+   ]
+  },
+  {
+   "country": "Maldives",
+   "iso": "MV",
+   "adjective": "Maldivian",
+   "demonyms": [
+    "Maldivian"
+   ],
+   "capitals": [],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Mohamed Muizzu"
+    }
+   ]
+  },
+  {
+   "country": "Mali",
+   "iso": "ML",
+   "adjective": "Malian",
+   "demonyms": [
+    "Malian"
+   ],
+   "capitals": [
+    "Bamako"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Assimi Goita"
+    }
+   ]
+  },
+  {
+   "country": "Malta",
+   "iso": "MT",
+   "adjective": "Maltese",
+   "demonyms": [
+    "Maltese"
+   ],
+   "capitals": [
+    "Valletta"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Myriam Spiteri Debono"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Robert Abela"
+    }
+   ]
+  },
+  {
+   "country": "Marshall Islands",
+   "iso": "MH",
+   "adjective": "",
+   "demonyms": [
+    "Marshallese"
+   ],
+   "capitals": [
+    "Majuro"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Hilda Heine"
+    }
+   ]
+  },
+  {
+   "country": "Mauritania",
+   "iso": "MR",
+   "adjective": "Mauritanian",
+   "demonyms": [
+    "Mauritanian"
+   ],
+   "capitals": [
+    "Nouakchott"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Mohamed Ould Ghazouani"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Mokhtar Ould Djay"
+    }
+   ]
+  },
+  {
+   "country": "Mauritius",
+   "iso": "MU",
+   "adjective": "Mauritian",
+   "demonyms": [
+    "Mauritian"
+   ],
+   "capitals": [
+    "Port Louis"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Dharam Gokhool"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Navin Ramgoolam"
+    }
+   ]
+  },
+  {
+   "country": "Mexico",
+   "iso": "MX",
+   "adjective": "Mexican",
+   "demonyms": [
+    "Mexican"
+   ],
+   "capitals": [
+    "Mexico City"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Claudia Sheinbaum"
+    }
+   ]
+  },
+  {
+   "country": "Federated States of Micronesia",
+   "iso": "FM",
+   "adjective": "Micronesian",
+   "demonyms": [
+    "Micronesian"
+   ],
+   "capitals": [
+    "Palikir"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Wesley Simina"
+    }
+   ]
+  },
+  {
+   "country": "Moldova",
+   "iso": "MD",
+   "adjective": "Moldovan",
+   "demonyms": [
+    "Moldovan"
+   ],
+   "capitals": [
+    "Chișinău"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Maia Sandu"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Vasile Tofan"
+    }
+   ]
+  },
+  {
+   "country": "Monaco",
+   "iso": "MC",
+   "adjective": "",
+   "demonyms": [
+    "Monegasque",
+    "Monacan"
+   ],
+   "capitals": [],
+   "leaders": [
+    {
+     "office": "Sovereign Prince",
+     "name": "Albert II"
+    },
+    {
+     "office": "Minister of State",
+     "name": "Christophe Mirmand"
+    }
+   ]
+  },
+  {
+   "country": "Mongolia",
+   "iso": "MN",
+   "adjective": "Mongolian",
+   "demonyms": [
+    "Mongolian"
+   ],
+   "capitals": [
+    "Ulaanbaatar"
+   ],
+   "leaders": [
+    {
+     "office": "Acting President",
+     "name": "Sandagiin Byambatsogt"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Nyam-Osoryn Uchral"
+    }
+   ]
+  },
+  {
+   "country": "Montenegro",
+   "iso": "ME",
+   "adjective": "Montenegrin",
+   "demonyms": [
+    "Montenegrin"
+   ],
+   "capitals": [
+    "Podgorica"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Jakov Milatović"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Milojko Spajić"
+    }
+   ]
+  },
+  {
+   "country": "Morocco",
+   "iso": "MA",
+   "adjective": "Moroccan",
+   "demonyms": [
+    "Moroccan"
+   ],
+   "capitals": [
+    "Rabat"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Mohammed VI"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Fatima Ezzahra El Mansouri"
+    }
+   ]
+  },
+  {
+   "country": "Mozambique",
+   "iso": "MZ",
+   "adjective": "Mozambican",
+   "demonyms": [
+    "Mozambican"
+   ],
+   "capitals": [
+    "Maputo"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Daniel Chapo"
+    }
+   ]
+  },
+  {
+   "country": "Myanmar",
+   "iso": "MM",
+   "adjective": "",
+   "demonyms": [
+    "Burmese"
+   ],
+   "capitals": [
+    "Naypyidaw",
+    "Naypyitaw"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Min Aung Hlaing"
+    }
+   ]
+  },
+  {
+   "country": "Namibia",
+   "iso": "NA",
+   "adjective": "Namibian",
+   "demonyms": [
+    "Namibian"
+   ],
+   "capitals": [
+    "Windhoek"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Netumbo Nandi-Ndaitwah"
+    }
+   ]
+  },
+  {
+   "country": "Nauru",
+   "iso": "NR",
+   "adjective": "Nauruan",
+   "demonyms": [
+    "Nauruan"
+   ],
+   "capitals": [
+    "Yaren"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "David Adeang"
+    }
+   ]
+  },
+  {
+   "country": "Nepal",
+   "iso": "NP",
+   "adjective": "Nepali",
+   "demonyms": [
+    "Nepalese",
+    "Nepali"
+   ],
+   "capitals": [
+    "Kathmandu"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Ram Chandra Paudel"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Balen Shah"
+    }
+   ]
+  },
+  {
+   "country": "Netherlands",
+   "iso": "NL",
+   "adjective": "Dutch",
+   "demonyms": [
+    "Dutch"
+   ],
+   "capitals": [
+    "Amsterdam",
+    "The Hague"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Willem-Alexander"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Rob Jetten"
+    }
+   ]
+  },
+  {
+   "country": "New Zealand",
+   "iso": "NZ",
+   "adjective": "",
+   "demonyms": [
+    "New Zealander"
+   ],
+   "capitals": [
+    "Wellington"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Charles III"
+    },
+    {
+     "office": "Caretaker Prime Minister",
+     "name": "Christopher Luxon"
+    }
+   ]
+  },
+  {
+   "country": "Nicaragua",
+   "iso": "NI",
+   "adjective": "Nicaraguan",
+   "demonyms": [
+    "Nicaraguan"
+   ],
+   "capitals": [
+    "Managua"
+   ],
+   "leaders": [
+    {
+     "office": "Co-Presidents",
+     "name": "Daniel Ortega"
+    },
+    {
+     "office": "Co-Presidents",
+     "name": "Rosario Murillo"
+    }
+   ]
+  },
+  {
+   "country": "Niger",
+   "iso": "NE",
+   "adjective": "Nigerien",
+   "demonyms": [
+    "Nigerien"
+   ],
+   "capitals": [
+    "Niamey"
+   ],
+   "leaders": [
+    {
+     "office": "President of the National Council for the Safeguard of the Homeland",
+     "name": "Abdourahamane Tiani"
+    },
+    {
+     "office": "Transitional President",
+     "name": "Abdourahamane Tiani"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Ali Lamine Zeine"
+    }
+   ]
+  },
+  {
+   "country": "Nigeria",
+   "iso": "NG",
+   "adjective": "Nigerian",
+   "demonyms": [
+    "Nigerian"
+   ],
+   "capitals": [
+    "Abuja",
+    "Lagos"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Bola Tinubu"
+    }
+   ]
+  },
+  {
+   "country": "North Korea",
+   "iso": "KP",
+   "adjective": "North Korean",
+   "demonyms": [
+    "North Korean"
+   ],
+   "capitals": [
+    "Pyongyang"
+   ],
+   "leaders": [
+    {
+     "office": "General Secretary of the Workers' Party",
+     "name": "Kim Jong Un"
+    },
+    {
+     "office": "President of the State Affairs Commission",
+     "name": "Kim Jong Un"
+    },
+    {
+     "office": "Premier",
+     "name": "Pak Thae-song"
+    }
+   ]
+  },
+  {
+   "country": "North Macedonia",
+   "iso": "MK",
+   "adjective": "",
+   "demonyms": [
+    "Macedonian"
+   ],
+   "capitals": [
+    "Skopje"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Gordana Siljanovska-Davkova"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Hristijan Mickoski"
+    }
+   ]
+  },
+  {
+   "country": "Norway",
+   "iso": "NO",
+   "adjective": "Norwegian",
+   "demonyms": [
+    "Norwegian"
+   ],
+   "capitals": [
+    "Oslo"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Haakon VIII"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Jonas Gahr Støre"
+    }
+   ]
+  },
+  {
+   "country": "Oman",
+   "iso": "OM",
+   "adjective": "Omani",
+   "demonyms": [
+    "Omani"
+   ],
+   "capitals": [
+    "Muscat"
+   ],
+   "leaders": [
+    {
+     "office": "Sultan",
+     "name": "Haitham bin Tariq"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Haitham bin Tariq"
+    }
+   ]
+  },
+  {
+   "country": "Pakistan",
+   "iso": "PK",
+   "adjective": "Pakistani",
+   "demonyms": [
+    "Pakistani"
+   ],
+   "capitals": [
+    "Islamabad",
+    "Karachi"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Asif Ali Zardari"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Shehbaz Sharif"
+    }
+   ]
+  },
+  {
+   "country": "Palau",
+   "iso": "PW",
+   "adjective": "Palauan",
+   "demonyms": [
+    "Palauan"
+   ],
+   "capitals": [
+    "Ngerulmud"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Surangel Whipps Jr."
+    }
+   ]
+  },
+  {
+   "country": "Palestine",
+   "iso": "PS",
+   "adjective": "Palestinian",
+   "demonyms": [
+    "Palestinian"
+   ],
+   "capitals": [
+    "Ramallah",
+    "East Jerusalem",
+    "Jerusalem"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Mahmoud Abbas"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Mohammad Mustafa"
+    }
+   ]
+  },
+  {
+   "country": "Panama",
+   "iso": "PA",
+   "adjective": "Panamanian",
+   "demonyms": [
+    "Panamanian"
+   ],
+   "capitals": [
+    "Panama City"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "José Raúl Mulino"
+    }
+   ]
+  },
+  {
+   "country": "Papua New Guinea",
+   "iso": "PG",
+   "adjective": "",
+   "demonyms": [
+    "Papua New Guinean"
+   ],
+   "capitals": [
+    "Port Moresby"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Charles III"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "James Marape"
+    }
+   ]
+  },
+  {
+   "country": "Paraguay",
+   "iso": "PY",
+   "adjective": "Paraguayan",
+   "demonyms": [
+    "Paraguayan"
+   ],
+   "capitals": [
+    "Asunción"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Pedro Alliana"
+    }
+   ]
+  },
+  {
+   "country": "Peru",
+   "iso": "PE",
+   "adjective": "Peruvian",
+   "demonyms": [
+    "Peruvian"
+   ],
+   "capitals": [
+    "Lima"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Keiko Fujimori"
+    }
+   ]
+  },
+  {
+   "country": "Philippines",
+   "iso": "PH",
+   "adjective": "Philippine",
+   "demonyms": [
+    "Filipino",
+    "Filipina",
+    "Philippine"
+   ],
+   "capitals": [
+    "Manila"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Bongbong Marcos"
+    }
+   ]
+  },
+  {
+   "country": "Poland",
+   "iso": "PL",
+   "adjective": "Polish",
+   "demonyms": [
+    "Polish"
+   ],
+   "capitals": [
+    "Warsaw"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Karol Nawrocki"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Donald Tusk"
+    }
+   ]
+  },
+  {
+   "country": "Portugal",
+   "iso": "PT",
+   "adjective": "Portuguese",
+   "demonyms": [
+    "Portuguese"
+   ],
+   "capitals": [
+    "Lisbon"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "António José Seguro"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Luís Montenegro"
+    }
+   ]
+  },
+  {
+   "country": "Qatar",
+   "iso": "QA",
+   "adjective": "Qatari",
+   "demonyms": [
+    "Qatari"
+   ],
+   "capitals": [
+    "Doha"
+   ],
+   "leaders": [
+    {
+     "office": "Emir",
+     "name": "Tamim bin Hamad Al Thani"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Mohammed bin Abdulrahman bin Jassim Al Thani"
+    }
+   ]
+  },
+  {
+   "country": "Romania",
+   "iso": "RO",
+   "adjective": "Romanian",
+   "demonyms": [
+    "Romanian"
+   ],
+   "capitals": [
+    "Bucharest"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Nicușor Dan"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Luca Niculescu"
+    }
+   ]
+  },
+  {
+   "country": "Russia",
+   "iso": "RU",
+   "adjective": "Russian",
+   "demonyms": [
+    "Russian"
+   ],
+   "capitals": [
+    "Moscow"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Vladimir Putin"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Mikhail Mishustin"
+    }
+   ]
+  },
+  {
+   "country": "Rwanda",
+   "iso": "RW",
+   "adjective": "Rwandan",
+   "demonyms": [
+    "Rwandan",
+    "Rwandese"
+   ],
+   "capitals": [
+    "Kigali"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Paul Kagame"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Justin Nsengiyumva"
+    }
+   ]
+  },
+  {
+   "country": "Saint Kitts and Nevis",
+   "iso": "KN",
+   "adjective": "",
+   "demonyms": [
+    "Nevisian",
+    "Kittitian"
+   ],
+   "capitals": [
+    "Basseterre"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Charles III"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Terrance Drew"
+    }
+   ]
+  },
+  {
+   "country": "Saint Lucia",
+   "iso": "LC",
+   "adjective": "Saint Lucian",
+   "demonyms": [
+    "Saint Lucian"
+   ],
+   "capitals": [
+    "Castries"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Charles III"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Philip J. Pierre"
+    }
+   ]
+  },
+  {
+   "country": "Saint Vincent and the Grenadines",
+   "iso": "VC",
+   "adjective": "Saint Vincent",
+   "demonyms": [
+    "Vincentian"
+   ],
+   "capitals": [
+    "Kingstown"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Charles III"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Godwin Friday"
+    }
+   ]
+  },
+  {
+   "country": "Samoa",
+   "iso": "WS",
+   "adjective": "Samoan",
+   "demonyms": [
+    "Samoan"
+   ],
+   "capitals": [
+    "Apia"
+   ],
+   "leaders": [
+    {
+     "office": "O le Ao o le Malo",
+     "name": "Tuimalealiʻifano Vaʻaletoʻa Sualauvi II"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Laʻauli Leuatea Schmidt"
+    }
+   ]
+  },
+  {
+   "country": "San Marino",
+   "iso": "SM",
+   "adjective": "",
+   "demonyms": [
+    "Sammarinese"
+   ],
+   "capitals": [],
+   "leaders": [
+    {
+     "office": "Captains Regent",
+     "name": "Gerardo Giovagnoli"
+    },
+    {
+     "office": "Captains Regent",
+     "name": "William Casali"
+    }
+   ]
+  },
+  {
+   "country": "São Tomé and Príncipe",
+   "iso": "ST",
+   "adjective": "",
+   "demonyms": [
+    "Santomean",
+    "Sao Tomean"
+   ],
+   "capitals": [
+    "São Tomé"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Carlos Vila Nova"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Américo Ramos"
+    }
+   ]
+  },
+  {
+   "country": "Saudi Arabia",
+   "iso": "SA",
+   "adjective": "Saudi",
+   "demonyms": [
+    "Saudi"
+   ],
+   "capitals": [
+    "Riyadh"
+   ],
+   "leaders": [
+    {
+     "office": "Crown Prince",
+     "name": "Mohammed bin Salman"
+    },
+    {
+     "office": "King",
+     "name": "Salman"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Mohammed bin Salman"
+    }
+   ]
+  },
+  {
+   "country": "Senegal",
+   "iso": "SN",
+   "adjective": "Senegalese",
+   "demonyms": [
+    "Senegalese"
+   ],
+   "capitals": [
+    "Dakar"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Bassirou Diomaye Faye"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Ahmadou Al Aminou Lo"
+    }
+   ]
+  },
+  {
+   "country": "Serbia",
+   "iso": "RS",
+   "adjective": "Serbian",
+   "demonyms": [
+    "Serbian",
+    "Serb"
+   ],
+   "capitals": [
+    "Belgrade"
+   ],
+   "leaders": [
+    {
+     "office": "Acting President",
+     "name": "Aleksandar Čupić"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Đuro Macut"
+    }
+   ]
+  },
+  {
+   "country": "Seychelles",
+   "iso": "SC",
+   "adjective": "",
+   "demonyms": [
+    "Seychellois",
+    "Seychelloise"
+   ],
+   "capitals": [],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Patrick Herminie"
+    }
+   ]
+  },
+  {
+   "country": "Sierra Leone",
+   "iso": "SL",
+   "adjective": "Sierra Leonean",
+   "demonyms": [
+    "Sierra Leonean"
+   ],
+   "capitals": [
+    "Freetown"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Julius Maada Bio"
+    }
+   ]
+  },
+  {
+   "country": "Singapore",
+   "iso": "SG",
+   "adjective": "Singaporean",
+   "demonyms": [
+    "Singaporean"
+   ],
+   "capitals": [],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Tharman Shanmugaratnam"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Lawrence Wong"
+    }
+   ]
+  },
+  {
+   "country": "Slovakia",
+   "iso": "SK",
+   "adjective": "Slovak",
+   "demonyms": [
+    "Slovak"
+   ],
+   "capitals": [
+    "Bratislava"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Peter Pellegrini"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Robert Fico"
+    }
+   ]
+  },
+  {
+   "country": "Slovenia",
+   "iso": "SI",
+   "adjective": "Slovenian",
+   "demonyms": [
+    "Slovene",
+    "Slovenian"
+   ],
+   "capitals": [
+    "Ljubljana"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Nataša Pirc Musar"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Janez Janša"
+    }
+   ]
+  },
+  {
+   "country": "Solomon Islands",
+   "iso": "SB",
+   "adjective": "",
+   "demonyms": [
+    "Solomon Islander"
+   ],
+   "capitals": [
+    "Honiara"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Charles III"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Matthew Wale"
+    }
+   ]
+  },
+  {
+   "country": "Somalia",
+   "iso": "SO",
+   "adjective": "Somali",
+   "demonyms": [
+    "Somali",
+    "Somalian"
+   ],
+   "capitals": [
+    "Mogadishu"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Hassan Sheikh Mohamud"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Hamza Abdi Barre"
+    }
+   ]
+  },
+  {
+   "country": "South Africa",
+   "iso": "ZA",
+   "adjective": "South African",
+   "demonyms": [
+    "South African"
+   ],
+   "capitals": [
+    "Pretoria",
+    "Cape Town",
+    "Bloemfontein"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Cyril Ramaphosa"
+    }
+   ]
+  },
+  {
+   "country": "South Korea",
+   "iso": "KR",
+   "adjective": "South Korean",
+   "demonyms": [
+    "South Korean"
+   ],
+   "capitals": [
+    "Seoul"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Lee Jae Myung"
+    }
+   ]
+  },
+  {
+   "country": "South Sudan",
+   "iso": "SS",
+   "adjective": "South Sudanese",
+   "demonyms": [
+    "South Sudanese"
+   ],
+   "capitals": [
+    "Juba"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Salva Kiir"
+    }
+   ]
+  },
+  {
+   "country": "Spain",
+   "iso": "ES",
+   "adjective": "Spanish",
+   "demonyms": [
+    "Spanish",
+    "Spaniard"
+   ],
+   "capitals": [
+    "Madrid"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Felipe VI"
+    },
+    {
+     "office": "Caretaker Prime Minister",
+     "name": "Pedro Sánchez"
+    }
+   ]
+  },
+  {
+   "country": "Sri Lanka",
+   "iso": "LK",
+   "adjective": "Sri Lankan",
+   "demonyms": [
+    "Sri Lankan"
+   ],
+   "capitals": [
+    "Colombo",
+    "Sri Jayawardenepura Kotte"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Anura Kumara Dissanayake"
+    }
+   ]
+  },
+  {
+   "country": "Sudan",
+   "iso": "SD",
+   "adjective": "Sudanese",
+   "demonyms": [
+    "Sudanese"
+   ],
+   "capitals": [
+    "Khartoum"
+   ],
+   "leaders": [
+    {
+     "office": "Prime Minister",
+     "name": "Kamil Idris"
+    }
+   ]
+  },
+  {
+   "country": "Suriname",
+   "iso": "SR",
+   "adjective": "Surinamese",
+   "demonyms": [
+    "Surinamese"
+   ],
+   "capitals": [
+    "Paramaribo"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Jennifer Geerlings-Simons"
+    }
+   ]
+  },
+  {
+   "country": "Sweden",
+   "iso": "SE",
+   "adjective": "Swedish",
+   "demonyms": [
+    "Swedish",
+    "Swede"
+   ],
+   "capitals": [
+    "Stockholm"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Carl XVI Gustaf"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Ulf Kristersson"
+    }
+   ]
+  },
+  {
+   "country": "Syria",
+   "iso": "SY",
+   "adjective": "Syrian",
+   "demonyms": [
+    "Syrian"
+   ],
+   "capitals": [
+    "Damascus"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Ahmed al-Sharaa"
+    }
+   ]
+  },
+  {
+   "country": "Tajikistan",
+   "iso": "TJ",
+   "adjective": "Tajik",
+   "demonyms": [
+    "Tajik",
+    "Tajikistani"
+   ],
+   "capitals": [
+    "Dushanbe"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Emomali Rahmon"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Qohir Rasulzoda"
+    }
+   ]
+  },
+  {
+   "country": "Tanzania",
+   "iso": "TZ",
+   "adjective": "Tanzanian",
+   "demonyms": [
+    "Tanzanian"
+   ],
+   "capitals": [
+    "Dodoma",
+    "Dar es Salaam"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Samia Suluhu Hassan"
+    }
+   ]
+  },
+  {
+   "country": "Thailand",
+   "iso": "TH",
+   "adjective": "Thai",
+   "demonyms": [
+    "Thai"
+   ],
+   "capitals": [
+    "Bangkok"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Vajiralongkorn"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Anutin Charnvirakul"
+    }
+   ]
+  },
+  {
+   "country": "Timor-Leste",
+   "iso": "TL",
+   "adjective": "East Timorese",
+   "demonyms": [
+    "East Timorese",
+    "Timorese"
+   ],
+   "capitals": [
+    "Dili"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "José Ramos-Horta"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Xanana Gusmão"
+    }
+   ]
+  },
+  {
+   "country": "Togo",
+   "iso": "TG",
+   "adjective": "Togolese",
+   "demonyms": [
+    "Togolese"
+   ],
+   "capitals": [
+    "Lomé"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Jean-Lucien Savi de Tové"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Faure Gnassingbé"
+    }
+   ]
+  },
+  {
+   "country": "Tonga",
+   "iso": "TO",
+   "adjective": "Tongan",
+   "demonyms": [
+    "Tongan"
+   ],
+   "capitals": [
+    "Nukuʻalofa"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Tupou VI"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Fatafehi Fakafānua"
+    }
+   ]
+  },
+  {
+   "country": "Trinidad and Tobago",
+   "iso": "TT",
+   "adjective": "",
+   "demonyms": [
+    "Trinidadian",
+    "Tobagonian"
+   ],
+   "capitals": [
+    "Port of Spain"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Christine Kangaloo"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Kamla Persad-Bissessar"
+    }
+   ]
+  },
+  {
+   "country": "Tunisia",
+   "iso": "TN",
+   "adjective": "Tunisian",
+   "demonyms": [
+    "Tunisian"
+   ],
+   "capitals": [
+    "Tunis"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Kais Saied"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Sara Zaafarani"
+    }
+   ]
+  },
+  {
+   "country": "Turkey",
+   "iso": "TR",
+   "adjective": "Turkish",
+   "demonyms": [
+    "Turkish",
+    "Turk"
+   ],
+   "capitals": [
+    "Ankara",
+    "Istanbul"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Recep Tayyip Erdoğan"
+    }
+   ]
+  },
+  {
+   "country": "Turkmenistan",
+   "iso": "TM",
+   "adjective": "Turkmen",
+   "demonyms": [
+    "Turkmen",
+    "Turkmenistani"
+   ],
+   "capitals": [
+    "Ashgabat"
+   ],
+   "leaders": [
+    {
+     "office": "Chairman of the People's Council",
+     "name": "Gurbanguly Berdimuhamedow"
+    },
+    {
+     "office": "President",
+     "name": "Serdar Berdimuhamedow"
+    }
+   ]
+  },
+  {
+   "country": "Tuvalu",
+   "iso": "TV",
+   "adjective": "Tuvaluan",
+   "demonyms": [
+    "Tuvaluan"
+   ],
+   "capitals": [
+    "Funafuti"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Charles III"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Feleti Teo"
+    }
+   ]
+  },
+  {
+   "country": "Uganda",
+   "iso": "UG",
+   "adjective": "Ugandan",
+   "demonyms": [
+    "Ugandan"
+   ],
+   "capitals": [
+    "Kampala"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Yoweri Museveni"
+    }
+   ]
+  },
+  {
+   "country": "Ukraine",
+   "iso": "UA",
+   "adjective": "Ukrainian",
+   "demonyms": [
+    "Ukrainian"
+   ],
+   "capitals": [
+    "Kyiv",
+    "Kiev"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Volodymyr Zelenskyy"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Serhii Koretskyi"
+    }
+   ]
+  },
+  {
+   "country": "United Arab Emirates",
+   "iso": "AE",
+   "adjective": "UAE",
+   "demonyms": [
+    "Emirati"
+   ],
+   "capitals": [
+    "Abu Dhabi",
+    "Dubai"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Mohamed bin Zayed Al Nahyan"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Mohammed bin Rashid Al Maktoum"
+    }
+   ]
+  },
+  {
+   "country": "United Kingdom",
+   "iso": "GB",
+   "adjective": "British",
+   "demonyms": [
+    "Briton",
+    "British"
+   ],
+   "capitals": [
+    "London"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Charles III"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Andy Burnham"
+    }
+   ]
+  },
+  {
+   "country": "United States",
+   "iso": "US",
+   "adjective": "US",
+   "demonyms": [
+    "American"
+   ],
+   "capitals": [
+    "Washington, D.C."
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Donald Trump"
+    }
+   ]
+  },
+  {
+   "country": "Uruguay",
+   "iso": "UY",
+   "adjective": "Uruguayan",
+   "demonyms": [
+    "Uruguayan"
+   ],
+   "capitals": [
+    "Montevideo"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Yamandú Orsi"
+    }
+   ]
+  },
+  {
+   "country": "Uzbekistan",
+   "iso": "UZ",
+   "adjective": "Uzbek",
+   "demonyms": [
+    "Uzbek",
+    "Uzbekistani"
+   ],
+   "capitals": [
+    "Tashkent"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Shavkat Mirziyoyev"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Abdulla Aripov"
+    }
+   ]
+  },
+  {
+   "country": "Vanuatu",
+   "iso": "VU",
+   "adjective": "",
+   "demonyms": [
+    "Ni-Vanuatu",
+    "Vanuatuan"
+   ],
+   "capitals": [
+    "Port Vila"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Nikenike Vurobaravu"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Jotham Napat"
+    }
+   ]
+  },
+  {
+   "country": "Vatican City",
+   "iso": "VA",
+   "adjective": "",
+   "demonyms": [],
+   "capitals": [],
+   "leaders": [
+    {
+     "office": "Pope",
+     "name": "Leo XIV"
+    },
+    {
+     "office": "President of the Governorate",
+     "name": "Raffaella Petrini"
+    }
+   ]
+  },
+  {
+   "country": "Venezuela",
+   "iso": "VE",
+   "adjective": "Venezuelan",
+   "demonyms": [
+    "Venezuelan"
+   ],
+   "capitals": [
+    "Caracas"
+   ],
+   "leaders": [
+    {
+     "office": "Acting President",
+     "name": "Delcy Rodríguez"
+    }
+   ]
+  },
+  {
+   "country": "Vietnam",
+   "iso": "VN",
+   "adjective": "Vietnamese",
+   "demonyms": [
+    "Vietnamese"
+   ],
+   "capitals": [
+    "Hanoi"
+   ],
+   "leaders": [
+    {
+     "office": "General Secretary of the Communist Party",
+     "name": "Tô Lâm"
+    },
+    {
+     "office": "President",
+     "name": "Tô Lâm"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Lê Minh Hưng"
+    }
+   ]
+  },
+  {
+   "country": "Yemen",
+   "iso": "YE",
+   "adjective": "Yemeni",
+   "demonyms": [
+    "Yemeni"
+   ],
+   "capitals": [
+    "Sanaa",
+    "Sana'a",
+    "Aden"
+   ],
+   "leaders": [
+    {
+     "office": "President of the Presidential Leadership Council",
+     "name": "Rashad al-Alimi"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Shaya al-Zindani"
+    }
+   ]
+  },
+  {
+   "country": "Zambia",
+   "iso": "ZM",
+   "adjective": "Zambian",
+   "demonyms": [
+    "Zambian"
+   ],
+   "capitals": [
+    "Lusaka"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Hakainde Hichilema"
+    }
+   ]
+  },
+  {
+   "country": "Zimbabwe",
+   "iso": "ZW",
+   "adjective": "Zimbabwean",
+   "demonyms": [
+    "Zimbabwean"
+   ],
+   "capitals": [
+    "Harare"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Emmerson Mnangagwa"
+    }
+   ]
+  },
+  {
+   "country": "Cook Islands",
+   "iso": "CK",
+   "adjective": "",
+   "demonyms": [
+    "Cook Islander"
+   ],
+   "capitals": [
+    "Avarua"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Charles III"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Mark Brown"
+    }
+   ]
+  },
+  {
+   "country": "Niue",
+   "iso": "NU",
+   "adjective": "",
+   "demonyms": [
+    "Niuean"
+   ],
+   "capitals": [
+    "Alofi"
+   ],
+   "leaders": [
+    {
+     "office": "King",
+     "name": "Charles III"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Dalton Tagelagi"
+    }
+   ]
+  },
+  {
+   "country": "Abkhazia",
+   "iso": null,
+   "adjective": "Abkhaz",
+   "demonyms": [
+    "Abkhaz",
+    "Abkhazian"
+   ],
+   "capitals": [
+    "Sukhumi"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Badra Gunba"
+    }
+   ]
+  },
+  {
+   "country": "Kosovo",
+   "iso": "XK",
+   "adjective": "",
+   "demonyms": [
+    "Kosovan",
+    "Kosovar"
+   ],
+   "capitals": [
+    "Pristina"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Justina Shiroka Pula"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Albin Kurti"
+    }
+   ]
+  },
+  {
+   "country": "Northern Cyprus",
+   "iso": null,
+   "adjective": "Turkish Cypriot",
+   "demonyms": [],
+   "capitals": [],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Tufan Erhürman"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Ünal Üstel"
+    }
+   ]
+  },
+  {
+   "country": "Sahrawi Arab Democratic Republic",
+   "iso": "EH",
+   "adjective": "Sahrawi",
+   "demonyms": [],
+   "capitals": [],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Brahim Ghali"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Bouchraya Hammoudi Bayoun"
+    }
+   ]
+  },
+  {
+   "country": "Somaliland",
+   "iso": null,
+   "adjective": "",
+   "demonyms": [
+    "Somalilander"
+   ],
+   "capitals": [
+    "Hargeisa"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Abdirahman Mohamed Abdullahi"
+    }
+   ]
+  },
+  {
+   "country": "South Ossetia",
+   "iso": null,
+   "adjective": "South Ossetian",
+   "demonyms": [
+    "South Ossetian"
+   ],
+   "capitals": [
+    "Tskhinvali"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Marat Kambolov"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Soslan Margiev"
+    }
+   ]
+  },
+  {
+   "country": "Taiwan",
+   "iso": "TW",
+   "adjective": "",
+   "demonyms": [
+    "Taiwanese"
+   ],
+   "capitals": [
+    "Taipei"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Lai Ching-te"
+    },
+    {
+     "office": "Premier",
+     "name": "Cho Jung-tai"
+    }
+   ]
+  },
+  {
+   "country": "Transnistria",
+   "iso": null,
+   "adjective": "Transnistrian",
+   "demonyms": [
+    "Transnistrian"
+   ],
+   "capitals": [
+    "Tiraspol"
+   ],
+   "leaders": [
+    {
+     "office": "President",
+     "name": "Vitali Neagu"
+    },
+    {
+     "office": "Prime Minister",
+     "name": "Aleksander Rozenberg"
+    }
+   ]
+  },
+  {
+   "country": "European Union",
+   "iso": "EU",
+   "adjective": "",
+   "demonyms": [],
+   "capitals": [],
+   "leaders": [
+    {
+     "office": "President of the European Council",
+     "name": "António Costa"
+    },
+    {
+     "office": "President of the European Commission",
+     "name": "Ursula von der Leyen"
+    }
+   ]
+  }
+ ]
+}

@@ -160,6 +160,14 @@ HTML = """<!DOCTYPE html>
   .modal-actions .btn { width: auto; flex: 1; margin-top: 0; padding: 10px 14px; font-size: 0.8rem; }
   .btn.secondary { background: var(--surface); color: var(--accent); border: 1px solid var(--brand); box-shadow: none; }
 
+  /* Paste shortcut at the top of each tab, and the "Post on X" link beside Copy */
+  .paste-btn { margin: 0 0 12px; }
+  .paste-msg { margin: -4px 0 12px; color: var(--warn-text); line-height: 1.5; }
+  a.copy-btn { display: inline-block; text-decoration: none; line-height: normal; }
+  .x-btn { border-color: var(--brand); color: var(--accent); }
+  .x-btn:hover { background: var(--accent-soft); }
+  .posted-btn.nudge { border-color: var(--brand); color: var(--accent); background: var(--accent-soft); }
+
   /* Photo tab */
   .field { margin-top: 14px; }
   .field label { margin-bottom: 6px; }
@@ -245,6 +253,8 @@ HTML = """<!DOCTYPE html>
       <strong>Smart detection:</strong> If you paste a direct quote (e.g. <em>Rubio: "Our policy is an eye for an eye"</em>), it's kept word-for-word. News facts are rewritten in a fresh voice. <strong>Auto</strong> rotates between formats so your timeline doesn't repeat the same shape every post.
     </div>
     <div class="card">
+      <button class="btn secondary paste-btn" type="button" id="rewrite-paste-btn" onclick="pasteAndRun('rewrite', 4000, doRewrite)">Paste and rewrite</button>
+      <div class="note paste-msg" id="rewrite-paste-msg" style="display:none"></div>
       <label>Original Tweet or Quote</label>
       <textarea id="rewrite-input" placeholder='Paste a news tweet or direct quote...' oninput="countChars('rewrite-input','rewrite-count',4000)"></textarea>
       <div class="char-count" id="rewrite-count">0 / 4000</div>
@@ -278,6 +288,7 @@ HTML = """<!DOCTYPE html>
         <span class="result-chars" id="rewrite-chars"></span>
         <div class="actions">
           <button class="copy-btn" onclick="copyText('rewrite-output', this)">Copy</button>
+          <a class="copy-btn x-btn" href="https://x.com/intent/post" target="_blank" rel="noopener" onclick="return postOnX('rewrite-output', this)">Post on X</a>
           <button class="copy-btn" onclick="openCard('rewrite-output')">Image</button>
           <button class="copy-btn posted-btn" onclick="markPosted('rewrite-output', 'post', this)">Mark as posted</button>
         </div>
@@ -296,6 +307,7 @@ HTML = """<!DOCTYPE html>
           <span class="result-chars" id="thread-chars1"></span>
           <div class="actions">
           <button class="copy-btn" onclick="copyText('thread-post1', this)">Copy</button>
+          <a class="copy-btn x-btn" href="https://x.com/intent/post" target="_blank" rel="noopener" onclick="return postOnX('thread-post1', this)">Post on X</a>
           <button class="copy-btn" onclick="openCard('thread-post1')">Image</button>
           <button class="copy-btn posted-btn" onclick="markPosted('thread-post1', 'post', this)">Mark as posted</button>
         </div>
@@ -326,7 +338,7 @@ HTML = """<!DOCTYPE html>
         <li>Media flagged as graphic violence is dropped for non-followers. Describe it, or use a non-graphic image.</li>
         <li>Attribute every claim. A predicted report costs a post more than any other action.</li>
         <li>Don't re-upload other accounts' videos or photos. Media removed for copyright (DMCA) takes the post out of For You. Use your own image, or quote-post the original.</li>
-        <li>Check names and titles. World leaders update daily from Wikidata; add ministers and anyone else you cover often to <em>current_facts.txt</em>.</li>
+        <li>Check names and titles. Heads of state and government come from Wikipedia's list of current leaders, re-read every six hours; add ministers and anyone else you cover often to <em>current_facts.txt</em>.</li>
       </ul>
     </div>
   </div>
@@ -339,6 +351,8 @@ HTML = """<!DOCTYPE html>
       <strong>How it works:</strong> Picks the 2-3 most important facts and condenses into one clear tweet in Secret Feeds voice.
     </div>
     <div class="card">
+      <button class="btn secondary paste-btn" type="button" id="summarise-paste-btn" onclick="pasteAndRun('summarise', 10000, doSummarise)">Paste and summarise</button>
+      <div class="note paste-msg" id="summarise-paste-msg" style="display:none"></div>
       <label>Content to Summarise</label>
       <textarea class="tall" id="summarise-input" placeholder="Paste a long tweet, thread, or article text here..." oninput="countChars('summarise-input','summarise-count',10000)"></textarea>
       <div class="char-count" id="summarise-count">0 / 10000</div>
@@ -353,6 +367,7 @@ HTML = """<!DOCTYPE html>
         <span class="result-chars" id="summarise-chars"></span>
         <div class="actions">
           <button class="copy-btn" onclick="copyText('summarise-output', this)">Copy</button>
+          <a class="copy-btn x-btn" href="https://x.com/intent/post" target="_blank" rel="noopener" onclick="return postOnX('summarise-output', this)">Post on X</a>
           <button class="copy-btn" onclick="openCard('summarise-output')">Image</button>
           <button class="copy-btn posted-btn" onclick="markPosted('summarise-output', 'post', this)">Mark as posted</button>
         </div>
@@ -371,6 +386,8 @@ HTML = """<!DOCTYPE html>
       <strong>Why quote:</strong> a quote post counts as your own post, so X can show it to people who don't follow you. Reposts and replies only reach your followers. Your text is new, so there's no duplicate risk, and the original's author gets credit.
     </div>
     <div class="card">
+      <button class="btn secondary paste-btn" type="button" id="quote-paste-btn" onclick="pasteAndRun('quote', 5000, doQuote)">Paste and write quote</button>
+      <div class="note paste-msg" id="quote-paste-msg" style="display:none"></div>
       <label>Post to Quote</label>
       <textarea id="quote-input" placeholder="Paste the post you'll quote..." oninput="countChars('quote-input','quote-count',5000)"></textarea>
       <div class="char-count" id="quote-count">0 / 5000</div>
@@ -409,6 +426,8 @@ HTML = """<!DOCTYPE html>
       <strong>Example:</strong> 🇺🇸🇮🇷 US forces target Iranian air defence systems in overnight strikes
     </div>
     <div class="card">
+      <button class="btn secondary paste-btn" type="button" id="headline-paste-btn" onclick="pasteAndRun('headline', 5000, doHeadline)">Paste and make headline</button>
+      <div class="note paste-msg" id="headline-paste-msg" style="display:none"></div>
       <label>Original Tweet or Text</label>
       <textarea id="headline-input" placeholder="Paste the tweet or news text here..." oninput="countChars('headline-input','headline-count',5000)"></textarea>
       <div class="char-count" id="headline-count">0 / 5000</div>
@@ -423,6 +442,7 @@ HTML = """<!DOCTYPE html>
         <span class="result-chars" id="headline-chars"></span>
         <div class="actions">
           <button class="copy-btn" onclick="copyText('headline-output', this)">Copy</button>
+          <a class="copy-btn x-btn" href="https://x.com/intent/post" target="_blank" rel="noopener" onclick="return postOnX('headline-output', this)">Post on X</a>
           <button class="copy-btn" onclick="openCard('headline-output')">Image</button>
           <button class="copy-btn posted-btn" onclick="markPosted('headline-output', 'post', this)">Mark as posted</button>
         </div>
@@ -619,9 +639,11 @@ HTML = """<!DOCTYPE html>
             <span class="result-chars" id="qc-caption-chars"></span>
             <div class="actions">
               <button class="copy-btn" onclick="copyText('qc-caption-output', this)">Copy</button>
+              <a class="copy-btn x-btn" href="https://x.com/intent/post" target="_blank" rel="noopener" onclick="return postOnX('qc-caption-output', this)">Post on X</a>
               <button class="copy-btn posted-btn" onclick="markPosted('qc-caption-output', 'post', this)">Mark as posted</button>
             </div>
           </div>
+          <div class="note">Post on X opens X with this caption filled in. Add the card there: press Copy image first and paste it into the post, or attach the file you downloaded.</div>
           <div class="note" id="qc-caption-note" style="display:none"></div>
           <div class="warnings" id="qc-caption-warnings"></div>
         </div>
@@ -647,6 +669,7 @@ HTML = """<!DOCTYPE html>
       <a class="bm" data-tab="headline" href="#">SF Headline</a>
       <a class="bm" data-tab="photo" href="#">SF Quote card</a>
     </div>
+    <p style="margin-top:12px"><strong>On your phone:</strong> on X, open a news account's profile, tap the bell and choose All posts, and X alerts you when it posts. Copy the post's text, open this page, tap <em>Paste and rewrite</em>, read the result, then tap <em>Post on X</em>. X opens with the text filled in and you press Post.</p>
   </div>
 </main>
 
@@ -848,13 +871,13 @@ async function callEndpoint(endpoint, payload, btnId, spinnerId, errorId, result
 function doSummarise() {
   const content = document.getElementById('summarise-input').value.trim();
   if (!content) return;
-  callEndpoint('/summarise', { content }, 'summarise-btn', 'summarise-spinner', 'summarise-error', 'summarise-result', 'summarise-output', 'summarise-chars', 'summarise-warnings', 280, 'Summary');
+  return callEndpoint('/summarise', { content }, 'summarise-btn', 'summarise-spinner', 'summarise-error', 'summarise-result', 'summarise-output', 'summarise-chars', 'summarise-warnings', 280, 'Summary');
 }
 
 function doHeadline() {
   const content = document.getElementById('headline-input').value.trim();
   if (!content) return;
-  callEndpoint('/headline', { content }, 'headline-btn', 'headline-spinner', 'headline-error', 'headline-result', 'headline-output', 'headline-chars', 'headline-warnings', 280, 'Headline');
+  return callEndpoint('/headline', { content }, 'headline-btn', 'headline-spinner', 'headline-error', 'headline-result', 'headline-output', 'headline-chars', 'headline-warnings', 280, 'Headline');
 }
 
 function copyAlt(btn) {
@@ -866,7 +889,31 @@ function copyAlt(btn) {
 function doQuote() {
   const content = document.getElementById('quote-input').value.trim();
   if (!content) return;
-  callEndpoint('/quote', { content, angle: selectedAngle }, 'quote-btn', 'quote-spinner', 'quote-error', 'quote-result', 'quote-output', 'quote-chars', 'quote-warnings', 280);
+  return callEndpoint('/quote', { content, angle: selectedAngle }, 'quote-btn', 'quote-spinner', 'quote-error', 'quote-result', 'quote-output', 'quote-chars', 'quote-warnings', 280);
+}
+
+// One tap: take what you copied (a post from X), put it in the box and start writing.
+// Browsers only allow reading the clipboard from a tap or click, and may ask you once.
+async function pasteAndRun(name, max, run) {
+  const input = document.getElementById(name + '-input');
+  const msgId = name + '-paste-msg';
+  let text = '';
+  try {
+    text = (await navigator.clipboard.readText()).trim();
+  } catch (e) {
+    showNote(msgId, "Couldn't read what you copied. If your browser asked for permission, choose Allow and tap again. Otherwise paste into the box yourself.");
+    input.focus();
+    return;
+  }
+  if (!text) { showNote(msgId, "Nothing to paste. Copy the post's text on X first, then tap again."); return; }
+  showNote(msgId, '');
+  input.value = text;
+  countChars(name + '-input', name + '-count', max);
+  await run();
+  // Bring the result (or the error) into view: on a phone it lands below the fold.
+  const shown = [name + '-result', 'thread-result', name + '-error']
+    .map(id => document.getElementById(id)).find(el => el && el.offsetParent !== null);
+  if (shown) shown.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 }
 
 document.addEventListener('keydown', e => {
@@ -1103,6 +1150,8 @@ def facts_status():
     return jsonify({
         "world_leaders_updated": world_facts._cache.get("fetched_at"),
         "countries_loaded": len(world_facts._cache.get("countries", [])),
+        "source": world_facts._cache.get("source"),
+        "last_error": world_facts._cache.get("last_error"),
         "matched_for_q": world_facts.facts_for(q) if q else "add ?q=some headline to test matching",
     })
 

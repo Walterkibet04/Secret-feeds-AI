@@ -7,6 +7,8 @@ import re
 import unicodedata
 from pathlib import Path
 
+import world_facts
+
 STOCK_PHRASES = [
     "this is no longer",
     "sends a clear message",
@@ -109,8 +111,19 @@ def _plain(word: str) -> str:
     return "".join(c for c in unicodedata.normalize("NFKD", word.lower()) if not unicodedata.combining(c))
 
 
-def _known_name_words() -> set[str]:
-    """Words from the names in current_facts.txt ("Title: Name" lines and "X is the current ...")."""
+def _leaders_in(text: str) -> list[dict]:
+    """Today's leaders of the countries a post mentions. Empty if the list isn't loaded.
+    These checks are a courtesy, so nothing here may stop a rewrite."""
+    try:
+        return world_facts.countries_in(text)
+    except Exception:
+        return []
+
+
+def _known_name_words(text: str = "") -> set[str]:
+    """Name words a post is checked against: the names in current_facts.txt ("Title: Name"
+    lines and "X is the current ..."), plus the surnames of today's leaders in the
+    countries the post mentions."""
     try:
         lines = FACTS_FILE.read_text(encoding="utf-8").splitlines()
     except OSError:
@@ -128,7 +141,10 @@ def _known_name_words() -> set[str]:
                 m = re.match(r"(.+?) is (?:the current|a former)", sentence)
                 if m:
                     names.append(m.group(1))
-    return {w for n in names for w in n.split() if len(w) >= 4 and w[0].isupper()}
+    words = {w for n in names for w in n.split() if len(w) >= 4 and w[0].isupper()}
+    for rec in _leaders_in(text):
+        words.update(world_facts._surnames(rec))
+    return words
 
 
 def _one_edit_apart(a: str, b: str) -> bool:
@@ -141,12 +157,15 @@ def _one_edit_apart(a: str, b: str) -> bool:
 
 
 def _possible_misspellings(text: str) -> list[tuple[str, str]]:
-    known = _known_name_words()
+    known = _known_name_words(text)
     known_plain = {_plain(k): k for k in known}
+    # Spellings news copy uses for those leaders ("Zelensky" for "Zelenskyy") are fine as they are.
+    accepted = {_plain(a) for rec in _leaders_in(text)
+                for a in world_facts.ALIASES.get(rec.get("iso") or rec["country"], [])}
     out = []
     for raw in re.findall(r"[^\W\d_][\w'’-]*", text):
         word = re.sub(r"['’]s$", "", raw)
-        if len(word) < 4 or not word[0].isupper() or _plain(word) in known_plain:
+        if len(word) < 4 or not word[0].isupper() or _plain(word) in known_plain or _plain(word) in accepted:
             continue
         for kp, k in known_plain.items():
             if len(kp) >= 5 and _one_edit_apart(_plain(word), kp):
@@ -186,7 +205,7 @@ def check_post(text: str, limit: int | None = None, standalone: bool = False) ->
         warnings.append(f'Says "{former.group(0)}". AI models often have outdated officeholders; check it\'s still true.')
 
     for word, known in _possible_misspellings(text):
-        warnings.append(f'"{word}" looks like a misspelling of "{known}" (from current_facts.txt).')
+        warnings.append(f'"{word}" looks like a misspelling of "{known}". Check the name.')
 
     bare = _bare_titles(text)
     if bare:

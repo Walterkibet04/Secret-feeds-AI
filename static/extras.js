@@ -5,6 +5,7 @@
  *  - each follower's For You only draws on your 50 most recent original posts from the
  *    last 48 hours (thunder/config.rs), so ~25 a day is the useful ceiling;
  *  - the bot detector watches for bursts and machine-regular timing (bdsm/), so gaps vary.
+ * "Post on X" opens X's own post box with the text filled in; you press Post there.
  */
 (function () {
   const KEY = 'sf_posting_log_v1';
@@ -70,13 +71,34 @@
     btn.dataset.entry = entry.id;
     btn.textContent = 'Posted ✓ (undo)';
     btn.classList.add('posted');
+    btn.classList.remove('nudge');
     render();
   };
   function resetPosted(btn) {
     delete btn.dataset.entry;
     btn.textContent = 'Mark as posted';
-    btn.classList.remove('posted');
+    btn.classList.remove('posted', 'nudge');
   }
+
+  // ── Post on X ────────────────────────────────────────────────────────────
+  // The link opens X's own post box with the text filled in (X's "web intent"). You press
+  // Post there yourself; this page never posts anything. Afterwards the "Mark as posted"
+  // button asks you to log it, so the pacing counts stay right.
+  const X_INTENT = 'https://x.com/intent/post?text=';
+  const intentUrl = text => X_INTENT + encodeURIComponent(text);
+  window.postOnX = function (outputId, link) {
+    const out = document.getElementById(outputId);
+    const text = (out && out.textContent || '').trim();
+    if (!text) return false;                       // nothing written yet: don't open X
+    link.href = intentUrl(text);
+    const card = link.closest('.result-card, .thread-post');
+    const posted = card && card.querySelector('.posted-btn');
+    if (posted && !posted.dataset.entry) {
+      posted.textContent = 'Posted it? Log it';
+      posted.classList.add('nudge');
+    }
+    return true;                                   // let the link open
+  };
 
   // ── Pacing bar + log list ───────────────────────────────────────────────
   function render() {
@@ -152,6 +174,9 @@
     if (!out) return;
     const card = out.closest('.result-card, .thread-post');
     if (card) card.querySelectorAll('.posted-btn').forEach(resetPosted);
+    // Point "Post on X" at the new text straight away, so opening it in a new tab works too.
+    const xLink = card && card.querySelector('.x-btn');
+    if (xLink) xLink.href = intentUrl(out.textContent.trim());
 
     const text = out.textContent.trim();
     const log = load(), now = Date.now();
