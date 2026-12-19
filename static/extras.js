@@ -1,6 +1,7 @@
 /* Secret Feeds: posting log, pacing guard, extra checks, one-click send from X.
  *
- * The log lives in this browser (localStorage), so each device keeps its own.
+ * The log lives in this browser (localStorage), so each device keeps its own. Posts stay
+ * in it for 60 days so the Scores tab (scores.js) has enough history to compare.
  * Numbers come from X's published code (xai-org/x-algorithm):
  *  - each follower's For You only draws on your 50 most recent original posts from the
  *    last 48 hours (thunder/config.rs), so ~25 a day is the useful ceiling;
@@ -13,14 +14,20 @@
   const DAILY_SOFT = 20, DAILY_MAX = 25, WINDOW_48H = 50;
   const MIN_GAP_MIN = 10;
   const SAME_STORY = 0.3;
+  const KEEP_DAYS = 60, KEEP_MAX = 1500;
+  const SCORE_AFTER = 2 * 60 * MIN;    // a post is ready for its numbers two hours after posting
 
   // ── storage ──────────────────────────────────────────────────────────────
   function load() {
     try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { return []; }
   }
   function save(log) {
-    try { localStorage.setItem(KEY, JSON.stringify(log.filter(e => Date.now() - e.t < 14 * DAY).slice(-500))); }
-    catch (e) { /* private window or storage blocked: the tool still works, just without a log */ }
+    let keep = log.filter(e => Date.now() - e.t < KEEP_DAYS * DAY).slice(-KEEP_MAX);
+    for (let attempt = 0; attempt < 4; attempt++) {
+      try { localStorage.setItem(KEY, JSON.stringify(keep)); return; }
+      catch (e) { keep = keep.slice(Math.ceil(keep.length / 4)); }   // storage full: let the oldest quarter go and try again
+    }
+    /* private window or storage blocked: the tool still works, just without a log */
   }
   const originals = log => log.filter(e => e.kind !== 'reply');
 
@@ -62,7 +69,7 @@
     }
     const now = Date.now();
     const entry = { id: now.toString(36) + Math.random().toString(36).slice(2, 6), t: now, text, kind,
-                    format: out.dataset.format || '' };
+                    format: out.dataset.format || '', image: imageFor(outputId) };
     if (kind !== 'reply') {
       // Suggest a varied gap, 25 to 45 minutes, so posting times don't fall into a fixed rhythm.
       entry.next = now + (25 + Math.floor(Math.random() * 21)) * MIN;
@@ -74,6 +81,17 @@
     btn.classList.remove('nudge');
     render();
   };
+  // Which image went out with a post, as far as this page can tell: a card made in the Image
+  // window (cards.js notes it when you download, copy or share one), or the quote or reported
+  // card the caption was written for. It can be corrected on the Scores tab.
+  window.sfImageUsed = window.sfImageUsed || {};
+  function imageFor(outputId) {
+    if (outputId === 'qc-caption-output') {
+      const mode = document.querySelector('#photo-mode-row .fmt-btn.active');
+      return mode && mode.dataset.value === 'reported' ? 'Reported card' : 'Quote card';
+    }
+    return window.sfImageUsed[outputId] || '';
+  }
   function resetPosted(btn) {
     delete btn.dataset.entry;
     btn.textContent = 'Mark as posted';
@@ -131,9 +149,12 @@
     if (n24 >= DAILY_MAX) msg = `${n24} posts in 24 hours. Followers' For You only uses your 50 newest posts from the last 48 hours, so extra posts push your earlier ones out before they're seen.`;
     else if (n48 >= WINDOW_48H) msg = '50 posts in 48 hours: new posts now push older ones out of followers\' For You.';
     bits.push(`<button class="link-btn" onclick="toggleLog()">Log (${log.filter(e => now - e.t < H48).length})</button>`);
+    const toScore = orig.filter(e => e.views == null && !e.skip && now - e.t >= SCORE_AFTER && now - e.t < 7 * DAY).length;
+    if (toScore) bits.push(`<button class="link-btn" onclick="switchTab('scores')">${toScore} to score</button>`);
     bar.innerHTML = `<div class="pace-row">${bits.join('<span class="sep">·</span>')}</div>` +
       (msg ? `<div class="pace-msg">${esc(msg)}</div>` : '');
     renderLog(log);
+    if (window.renderScores) window.renderScores();
   }
 
   function renderLog(log) {
@@ -163,7 +184,7 @@
     render();
   };
   window.clearLog = function () {
-    if (!confirm('Clear your posting log on this device?')) return;
+    if (!confirm('Clear your posting log on this device? This also removes the numbers on the Scores tab.')) return;
     save([]); document.querySelectorAll('.posted-btn').forEach(resetPosted); render();
   };
 
@@ -174,6 +195,7 @@
     if (!out) return;
     const card = out.closest('.result-card, .thread-post');
     if (card) card.querySelectorAll('.posted-btn').forEach(resetPosted);
+    delete window.sfImageUsed[outputId];
     // Point "Post on X" at the new text straight away, so opening it in a new tab works too.
     const xLink = card && card.querySelector('.x-btn');
     if (xLink) xLink.href = intentUrl(out.textContent.trim());
@@ -213,7 +235,7 @@
 
   // ── One-click send from X (bookmarklets) ────────────────────────────────
   function setupBookmarklets() {
-    document.querySelectorAll('a.bm').forEach(a => {
+    document.querySelectorAll('a.bm[data-tab]').forEach(a => {
       const tab = a.dataset.tab;
       const url = location.origin + '/?tab=' + tab + '&go=1&text=';
       a.href = "javascript:(function(){var t=String(window.getSelection()).trim();" +
@@ -246,6 +268,8 @@
     history.replaceState(null, '', location.pathname);   // a reload won't run it again
     if (p.get('go') === '1' && typeof window[fn] === 'function') window[fn]();
   }
+
+  window.sfLog = { load, save, render, keyWords, hhmm, esc, originals, resetPosted, SCORE_AFTER };
 
   document.addEventListener('DOMContentLoaded', () => {
     render();

@@ -14,6 +14,7 @@ from checks import (
     word_overlap, overlap_warnings, too_similar,
 )
 import quotes
+import openings
 import world_facts
 
 load_dotenv()
@@ -214,6 +215,47 @@ HTML = """<!DOCTYPE html>
   #photo-canvas.movable { cursor: grab; touch-action: none; }
   #photo-canvas.movable:active { cursor: grabbing; }
 
+  /* Three openings */
+  .openings { display: none; margin-top: 14px; }
+  .opening-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; margin-bottom: 10px; box-shadow: 0 6px 20px rgba(120,60,20,0.05); }
+  .opening-card.picked { border-color: var(--brand); box-shadow: 0 0 0 3px var(--accent-soft); }
+  .opening-label { font-size: 0.7rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 6px; }
+  .opening-text { font-size: 0.93rem; line-height: 1.65; color: var(--text); white-space: pre-wrap; }
+  .opening-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 10px; }
+  .opening-foot .copy-btn { white-space: nowrap; flex: none; }
+
+  /* Scores tab */
+  .score-row { padding: 12px 0; border-bottom: 1px solid var(--border); }
+  .score-row:first-child { padding-top: 0; }
+  .score-row:last-child { border-bottom: none; padding-bottom: 0; }
+  .score-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 0.74rem; margin-bottom: 5px; }
+  .chip { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.68rem; font-weight: 600; background: var(--accent-soft); color: #5A4A42; white-space: nowrap; }
+  .chip.good { background: #E7F6EC; color: var(--green); }
+  .chip.mid { background: var(--warn-bg); color: var(--warn-text); }
+  .chip.low { background: var(--err-bg); color: var(--err-text); }
+  .chip.early { background: #F1ECE8; color: var(--muted); }
+  .score-text { font-size: 0.86rem; line-height: 1.5; color: var(--text); overflow-wrap: anywhere; }
+  .score-form { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 8px; }
+  input.num { width: 92px; padding: 8px 10px; font-size: 0.88rem; }
+  select.img-pick { width: auto; min-width: 132px; padding: 8px 10px; font-size: 0.82rem; }
+  .score-form .link-btn, .score-nums .link-btn { font-size: 0.78rem; }
+  .score-nums { font-size: 0.8rem; color: var(--muted); margin-top: 6px; }
+  .score-nums b { color: var(--text); font-size: 0.95rem; }
+  .score-sum { font-size: 0.87rem; line-height: 1.6; color: var(--text); }
+  .score-best { margin: 8px 0 0 18px; font-size: 0.83rem; line-height: 1.7; color: #5A4A42; }
+  .score-top { font-size: 0.83rem; line-height: 1.5; padding: 5px 0; color: #5A4A42; overflow-wrap: anywhere; }
+  .score-top b { color: var(--text); margin-right: 6px; }
+  .score-more { display: block; margin-top: 10px; }
+  .stat { margin-top: 18px; }
+  .stat-title { font-size: 0.7rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 6px; }
+  .stat-row { display: grid; grid-template-columns: minmax(104px, 1.3fr) 2fr 46px 58px; align-items: center; gap: 10px; padding: 4px 0; font-size: 0.8rem; }
+  .stat-row.thin { opacity: 0.45; }
+  .stat-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .stat-bar { height: 8px; background: #F3E6DD; border-radius: 99px; overflow: hidden; }
+  .stat-bar i { display: block; height: 100%; background: var(--brand); border-radius: 99px; }
+  .stat-val { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .stat-n { color: var(--muted); font-size: 0.72rem; text-align: right; white-space: nowrap; }
+
   /* Phones: logo and status on one row, tabs on the next */
   @media (max-width: 600px) {
     header { flex-wrap: wrap; padding: 8px 16px; }
@@ -225,6 +267,8 @@ HTML = """<!DOCTYPE html>
     .grid2 { grid-template-columns: 1fr; }
     .actions .copy-btn { padding: 6px 10px; }
     main { padding: 24px 16px 40px; }
+    .stat-row { grid-template-columns: minmax(88px, 1.2fr) 1.4fr 44px 54px; gap: 8px; }
+    input.num { width: 84px; }
   }
 </style>
 </head>
@@ -237,6 +281,7 @@ HTML = """<!DOCTYPE html>
     <button class="nav-btn" id="nav-headline" onclick="switchTab('headline')">Headline</button>
     <button class="nav-btn" id="nav-summarise" onclick="switchTab('summarise')">Summarise</button>
     <button class="nav-btn" id="nav-photo" onclick="switchTab('photo')">Photo</button>
+    <button class="nav-btn" id="nav-scores" onclick="switchTab('scores')">Scores</button>
   </nav>
   <span><span class="dot"></span><span class="status">Live</span></span>
 </header>
@@ -276,9 +321,14 @@ HTML = """<!DOCTYPE html>
       </div>
 
       <button class="btn" id="rewrite-btn" onclick="doRewrite()">Rewrite for Secret Feeds</button>
+      <button class="btn secondary" type="button" id="openings-btn" onclick="doOpenings()">Three openings to choose from</button>
+      <div class="fmt-hint">Three openings writes the same story three ways, each with a different first line. Use the one you would stop scrolling for.</div>
     </div>
     <div class="spinner" id="rewrite-spinner">⏳ Writing...</div>
     <div class="error" id="rewrite-error"></div>
+
+    <!-- Three openings to pick from -->
+    <div class="openings" id="openings-result"><div id="openings-list"></div></div>
 
     <!-- Single post result -->
     <div class="result-card" id="rewrite-result">
@@ -660,6 +710,36 @@ HTML = """<!DOCTYPE html>
     </div>
   </div>
 
+  <!-- SCORES TAB -->
+  <div class="tab" id="tab-scores">
+    <div class="page-title">Scores</div>
+    <p class="page-sub">About two hours after you post, enter the post's views and likes from X. You get its like rate, and over time which hours, formats and images are doing best.</p>
+    <div class="tip">
+      <strong>Why two hours:</strong> X gives a new post from an account under 50,000 followers a test run while it is under two hours old and has fewer than 200 Home views. It picks between those posts on likes per view, and starts each one at an assumed 1.5%. Aim for 2 likes per 100 views or better.
+    </div>
+    <div id="scores-inbox"></div>
+    <div class="card">
+      <label>Waiting for numbers</label>
+      <div id="scores-waiting"></div>
+    </div>
+    <div class="card">
+      <label>What's working</label>
+      <div id="scores-insights"></div>
+    </div>
+    <div class="card">
+      <label>Scored posts</label>
+      <div id="scores-done"></div>
+    </div>
+    <div class="tip">
+      <strong>One click from X</strong> (on a computer)
+      <p style="margin-top:4px">Drag this button to your bookmarks bar. Open one of your posts on x.com and click the bookmark: its views and likes are saved here against the right post.</p>
+      <div class="bm-row"><a class="bm bm-numbers" href="#">SF Numbers</a></div>
+      <p style="margin-top:12px"><strong>On your phone:</strong> open the post on X, read off its views and likes, and type them in above.</p>
+      <p style="margin-top:12px">The numbers are kept in this browser only, so your phone and your computer each have their own. To move them: <button class="link-btn" type="button" onclick="exportLog()">Save a copy</button> on one device, then <button class="link-btn" type="button" onclick="document.getElementById('scores-import').click()">Load a copy</button> on the other.</p>
+      <input type="file" id="scores-import" accept="application/json,.json" hidden onchange="importLog(this)">
+    </div>
+  </div>
+
   <div class="tip" style="margin-top:28px">
     <strong>One click from X</strong> (on a computer)
     <p style="margin-top:4px">Drag a button to your browser's bookmarks bar. On x.com, select a post's text and click the bookmark: this page opens with the text in and starts writing.</p>
@@ -669,14 +749,40 @@ HTML = """<!DOCTYPE html>
       <a class="bm" data-tab="headline" href="#">SF Headline</a>
       <a class="bm" data-tab="photo" href="#">SF Quote card</a>
     </div>
-    <p style="margin-top:12px"><strong>On your phone:</strong> on X, open a news account's profile, tap the bell and choose All posts, and X alerts you when it posts. Copy the post's text, open this page, tap <em>Paste and rewrite</em>, read the result, then tap <em>Post on X</em>. X opens with the text filled in and you press Post.</p>
+    <p style="margin-top:12px"><strong>On your phone:</strong> on X, open a news account's profile, tap the bell and choose All posts, and X alerts you when it posts. Copy the post's text, open this page, tap <em>Paste and rewrite</em>, read the result, then tap <em>Post on X</em>. X opens with the text filled in and you press Post. About two hours later, open <em>Scores</em> and enter the post's views and likes.</p>
   </div>
 </main>
 
 <div class="modal" id="card-modal" hidden onclick="if(event.target===this)closeCard()">
   <div class="modal-box" role="dialog" aria-label="Image for your post">
     <div class="modal-head"><strong>Image for your post</strong><button class="icon-btn" onclick="closeCard()" aria-label="Close">✕</button></div>
-    <div class="fmt-row" style="margin-top:0">
+    <div class="fmt-row" id="card-type-row" style="margin-top:0">
+      <button class="fmt-btn active" data-type="headline" onclick="cardType(this)">Headline</button>
+      <button class="fmt-btn" data-type="number" onclick="cardType(this)">Number</button>
+      <button class="fmt-btn" data-type="map" onclick="cardType(this)">Map</button>
+    </div>
+    <div id="card-number-fields" hidden>
+      <div class="fmt-row" id="card-figures" style="margin-top:10px"></div>
+      <div class="fmt-hint" id="card-figures-note"></div>
+      <div class="grid2">
+        <div class="field">
+          <label for="card-figure">Figure</label>
+          <input type="text" id="card-figure" maxlength="18" autocomplete="off" placeholder="e.g. 12,000 or $4.2bn">
+        </div>
+        <div class="field">
+          <label for="card-line">Line under it</label>
+          <input type="text" id="card-line" maxlength="140" autocomplete="off" placeholder="What the figure is">
+        </div>
+      </div>
+    </div>
+    <div id="card-map-fields" hidden>
+      <div class="field">
+        <label for="card-country">Country to highlight</label>
+        <select id="card-country"><option value="">Loading the map…</option></select>
+      </div>
+      <p class="fineprint" id="card-map-note"></p>
+    </div>
+    <div class="fmt-row">
       <button class="fmt-btn active" data-size="wide" onclick="cardSize(this)">Wide 16:9</button>
       <button class="fmt-btn" data-size="tall" onclick="cardSize(this)">Tall 4:5</button>
     </div>
@@ -785,9 +891,11 @@ async function doRewrite() {
   if (!tweet) return;
 
   document.getElementById('rewrite-btn').disabled = true;
+  document.getElementById('openings-btn').disabled = true;
   document.getElementById('rewrite-spinner').style.display = 'block';
   document.getElementById('rewrite-result').style.display = 'none';
   document.getElementById('thread-result').style.display = 'none';
+  document.getElementById('openings-result').style.display = 'none';
   document.getElementById('rewrite-error').style.display = 'none';
 
   try {
@@ -832,8 +940,84 @@ async function doRewrite() {
     el.style.display = 'block';
   } finally {
     document.getElementById('rewrite-btn').disabled = false;
+    document.getElementById('openings-btn').disabled = false;
     document.getElementById('rewrite-spinner').style.display = 'none';
   }
+}
+
+// Three openings: the same story written three ways. Pick one and it becomes the result,
+// with the same checks and buttons as a normal rewrite.
+let openingOptions = [];
+
+async function doOpenings() {
+  const tweet = document.getElementById('rewrite-input').value.trim();
+  if (!tweet) return;
+  const buttons = ['rewrite-btn', 'openings-btn'].map(id => document.getElementById(id));
+  buttons.forEach(b => { b.disabled = true; });
+  document.getElementById('rewrite-spinner').style.display = 'block';
+  ['rewrite-result', 'thread-result', 'openings-result', 'rewrite-error'].forEach(id => {
+    document.getElementById(id).style.display = 'none';
+  });
+  try {
+    const resp = await fetch('/openings', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ tweet })
+    });
+    const data = await resp.json();
+    if (data.error) throw new Error(data.error);
+    openingOptions = data.options;
+    const list = document.getElementById('openings-list');
+    list.innerHTML = '';
+    data.options.forEach((o, i) => {
+      const card = document.createElement('div');
+      card.className = 'opening-card';
+      const label = document.createElement('div');
+      label.className = 'opening-label'; label.textContent = o.label;
+      const text = document.createElement('div');
+      text.className = 'opening-text'; text.textContent = o.text;
+      const foot = document.createElement('div');
+      foot.className = 'opening-foot';
+      const meta = document.createElement('span');
+      const close = o.overlap && (o.overlap.percent >= 60 || o.overlap.longest_run >= 6);
+      meta.className = 'result-chars' + (close ? ' note-warn' : '');
+      meta.textContent = o.text.length + ' chars' + (o.overlap ? ' · ' + o.overlap.percent + '% of words match the original' + (close ? ', too close' : '') : '');
+      const use = document.createElement('button');
+      use.className = 'copy-btn x-btn'; use.type = 'button'; use.textContent = 'Use this one';
+      use.onclick = () => useOpening(i, card);
+      foot.append(meta, use);
+      card.append(label, text, foot);
+      list.appendChild(card);
+    });
+    document.getElementById('openings-result').style.display = 'block';
+  } catch(e) {
+    const el = document.getElementById('rewrite-error');
+    el.textContent = 'Error: ' + e.message;
+    el.style.display = 'block';
+  } finally {
+    buttons.forEach(b => { b.disabled = false; });
+    document.getElementById('rewrite-spinner').style.display = 'none';
+  }
+}
+
+function useOpening(i, card) {
+  const o = openingOptions[i];
+  if (!o) return;
+  document.querySelectorAll('.opening-card').forEach(c => c.classList.remove('picked'));
+  card.classList.add('picked');
+  const out = document.getElementById('rewrite-output');
+  document.getElementById('rewrite-label').textContent = 'Rewritten Post · ' + o.label;
+  out.textContent = o.text;
+  document.getElementById('rewrite-chars').textContent = o.text.length + ' / 4000 chars';
+  showNote('rewrite-note', '');
+  showOverlap('rewrite-overlap', o.overlap);
+  showWarnings('rewrite-warnings', o.warnings);
+  out.dataset.format = o.format_label;
+  document.getElementById('thread-result').style.display = 'none';
+  const result = document.getElementById('rewrite-result');
+  result.style.display = 'block';
+  afterResult('rewrite-output', 'rewrite-warnings');
+  result.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 }
 
 async function callEndpoint(endpoint, payload, btnId, spinnerId, errorId, resultId, outputId, charsId, warningsId, limit, formatName) {
@@ -926,13 +1110,28 @@ document.addEventListener('keydown', e => {
   }
 });
 </script>
-<script src="/static/extras.js"></script>
-<script src="/static/cards.js"></script>
-<script src="/static/speaker.js"></script>
-<script src="/static/photo.js"></script>
+<script>window.SF_V = "{{ v }}";</script>
+<script src="/static/extras.js?v={{ v }}"></script>
+<script src="/static/scores.js?v={{ v }}"></script>
+<script src="/static/cards.js?v={{ v }}"></script>
+<script src="/static/speaker.js?v={{ v }}"></script>
+<script src="/static/photo.js?v={{ v }}"></script>
 </body>
 </html>"""
 
+
+def _static_version() -> str:
+    """A stamp that changes whenever a file in /static changes. It goes on the script addresses,
+    so after an update a browser never pairs the new page with scripts it saved earlier."""
+    folder = os.path.join(os.path.dirname(os.path.abspath(__file__)), "static")
+    try:
+        files = [os.path.join(folder, f) for f in os.listdir(folder)]
+        return f"{max(int(os.path.getmtime(f)) for f in files):x}{sum(os.path.getsize(f) for f in files):x}"
+    except (OSError, ValueError):
+        return "0"
+
+
+STATIC_VERSION = _static_version()
 
 RETRIED_NOTE = "The first draft copied too much of the tweet you pasted, so it was rewritten again."
 STILL_CLOSE_NOTE = "Tried twice and it's still close to the tweet you pasted. Edit it by hand or press the button again."
@@ -971,7 +1170,7 @@ def _with_overlap(payload: dict, original: str, text: str, key: str = "warnings"
 
 @app.route("/")
 def index():
-    return render_template_string(HTML, formats=FORMATS)
+    return render_template_string(HTML, formats=FORMATS, v=STATIC_VERSION)
 
 
 @app.route("/favicon.png")
@@ -1141,6 +1340,44 @@ def speaker_endpoint():
     if not result["speaker"]:
         result["note"] = "I couldn't tell who is speaking. Type their name in the Who said it box. " + result["note"]
     return jsonify(result)
+
+
+@app.route("/openings", methods=["POST"])
+def openings_endpoint():
+    """The same story written three ways, each with a different first line (see openings.py)."""
+    data = request.get_json() or {}
+    tweet = clean_pasted(str(data.get("tweet", "")))
+    if not tweet:
+        return jsonify({"error": "No tweet provided"}), 400
+    if len(tweet) > 5000:
+        return jsonify({"error": "Text too long"}), 400
+    try:
+        reply = call_ai(openings.build_prompt(tweet))
+    except Exception as e:
+        log.error(f"Openings error: {e}")
+        return jsonify({"error": "AI rate limit reached. Please wait 1-2 minutes and try again."}), 500
+    options = []
+    for key, label, log_label, text in openings.parse(reply):
+        text = _tidy(text)
+        if text:
+            options.append(_with_overlap({"key": key, "label": label, "format_label": log_label,
+                                          "text": text, "warnings": check_post(text)}, tweet, text))
+    if len(options) < 2:
+        log.warning("Openings: the reply did not contain separate versions")
+        return jsonify({"error": "That didn't come back as three versions. Press the button again."}), 502
+    return jsonify({"options": options})
+
+
+@app.route("/countries", methods=["POST"])
+def countries_endpoint():
+    """Which countries a post is about, most mentioned first. The map card uses it to pick a country."""
+    data = request.get_json() or {}
+    text = clean_pasted(str(data.get("text", "")))[:6000]
+    try:
+        found = world_facts.countries_in(text)
+    except Exception:
+        found = []
+    return jsonify({"countries": [{"iso": c["iso"], "name": c["country"]} for c in found if c.get("iso")]})
 
 
 @app.route("/facts")
