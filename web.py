@@ -191,6 +191,10 @@ HTML = """<!DOCTYPE html>
   .finder-status { font-size: 0.82rem; line-height: 1.5; padding: 10px 12px; border-radius: 10px; }
   .finder-status.ok { background: #F0FAF3; border: 1px solid #BFE5CB; color: var(--green); }
   .finder-status.warn { background: var(--warn-bg); border: 1px solid var(--warn-border); color: var(--warn-text); }
+  #qc-caption-status { margin-top: 12px; background: var(--field); border: 1px solid var(--border); color: var(--muted); }
+  #qc-caption-status.ok { background: #F0FAF3; border-color: #BFE5CB; color: var(--green); }
+  #qc-caption-status.warn { background: var(--warn-bg); border-color: var(--warn-border); color: var(--warn-text); }
+  #qc-caption-status .link-btn { font-size: inherit; }
   .option-btn { display: block; width: 100%; text-align: left; margin-top: 8px; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--border-strong); background: var(--surface); color: var(--text); font: inherit; font-size: 0.84rem; line-height: 1.45; cursor: pointer; }
   .option-btn:hover { border-color: var(--brand); background: var(--accent-soft); }
   .option-btn.switch-btn { border-color: var(--brand); color: var(--accent); font-weight: 600; }
@@ -526,8 +530,9 @@ HTML = """<!DOCTYPE html>
           <div class="note" id="qc-find-links" style="display:none"></div>
         </div>
         <div class="finder-photo" id="qc-photo-status" hidden></div>
+        <div class="finder-status" id="qc-caption-status" hidden></div>
         <div class="gallery" id="qc-gallery" hidden></div>
-        <div class="fmt-hint">On a quote card, only words that appear in your text, inside quotation marks or in the speaker's own post, go on the card. A headline like "Zelensky says Russia fired…" is a reporter's summary, so it has no exact words to take.</div>
+        <div class="fmt-hint">On a quote card, only words that appear in your text, inside quotation marks or in the speaker's own post, go on the card. A headline like "Zelensky says Russia fired…" is a reporter's summary, so it has no exact words to take. The caption for X is written at the same time and sits under the card.</div>
       </div>
       <label for="photo-file">Photo</label>
       <label class="drop" id="photo-drop" for="photo-file" style="text-transform:none;letter-spacing:0;font-weight:500;margin:0">
@@ -693,6 +698,7 @@ HTML = """<!DOCTYPE html>
               <button class="copy-btn posted-btn" onclick="markPosted('qc-caption-output', 'post', this)">Mark as posted</button>
             </div>
           </div>
+          <div class="note note-warn" id="qc-caption-stale" style="display:none">The card has changed since this caption was written. Press "Write the caption again".</div>
           <div class="note">Post on X opens X with this caption filled in. Add the card there: press Copy image first and paste it into the post, or attach the file you downloaded.</div>
           <div class="note" id="qc-caption-note" style="display:none"></div>
           <div class="warnings" id="qc-caption-warnings"></div>

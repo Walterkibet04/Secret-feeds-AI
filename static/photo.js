@@ -634,6 +634,7 @@
     $('photo-share-btn').hidden = !(navigator.canShare && navigator.canShare({ files: [new File([''], 'x.jpg', { type: 'image/jpeg' })] }));
     $('photo-drop-label').textContent = (commons ? commons.label : file.name) + ' · choose another';
     redraw();
+    captionUi();
   }
 
   // ── quote card: find the speaker, their exact words and a free photo ─────
@@ -662,6 +663,7 @@
   function switchCard(mode) {
     setMode(mode);
     if (finder.last) showFinder(finder.last);
+    writeCaption(true);
   }
 
   function showFinder(data) {
@@ -701,6 +703,7 @@
       useQuote(o);
       status.className = 'finder-status ok';
       status.textContent = '✓ Using the quote you picked. Check it is the speaker\'s words, not someone else\'s quoted in the same post.';
+      writeCaption(true);
     } }, '“' + o + '”')));
 
     rep.textContent = data.status !== 'exact' && data.reported ? 'What the post says they said: ' + data.reported : '';
@@ -892,6 +895,7 @@
         body: JSON.stringify({ text, own_words: $('qc-own').checked }) });
       const data = await resp.json();
       if (data.error) throw new Error(data.error);
+      clearCaption();                // a new post: the caption on screen belongs to the last one
       if (data.speaker) setField('qc-speaker', data.speaker);
       setField('qc-title', data.role || '');
       setField('qc-where', data.where || '');
@@ -899,6 +903,7 @@
       // Only words found in your text go in the quote box. No match means an empty box, not a guess.
       if (data.status === 'exact') useQuote(data.quote); else { s.verified = ''; setField('qc-quote', ''); }
       showFinder(data);
+      writeCaption(true);            // written while the photo is being found, not after it
       await findPhoto(data.speaker);
     } catch (e) {
       $('qc-find-error').textContent = 'Error: ' + e.message;
@@ -918,32 +923,113 @@
     }));
   }
 
-  window.writeCardCaption = async function () {
+  // ── the caption for X ─────────────────────────────────────────────────────
+  // The caption is written as soon as the card has its words: when "Find" comes back, when the
+  // card is switched between quote and reported, and when another quote is picked. Nothing to
+  // press. The button under the card is for a second version, or after the card is edited by hand.
+  //   seq     goes up with every request, so a reply that arrives late is recognised and dropped
+  //   flying  the request still out, if any
+  //   key     the card the caption on screen was written for
+  //   made    captions already written, by card, so switching back and forth costs nothing
+  const caption = { seq: 0, flying: 0, key: '', made: new Map(), state: '', why: '' };
+
+  function captionAsk() {
     const reported = s.mode === 'reported';
-    const quote = reported ? cleanHeadline(s.headline) : cleanQuote(s.quote), speaker = s.speaker.trim();
-    if (!quote || !speaker) { alert(reported ? 'Add the headline and who said it first.' : 'Add the quote and who said it first.'); return; }
+    return { quote: reported ? cleanHeadline(s.headline) : cleanQuote(s.quote), speaker: s.speaker.trim(),
+             title: s.title.trim(), where: s.where.trim(), date: prettyDate(), kind: s.mode };
+  }
+  const captionKey = a => JSON.stringify([a.kind, a.quote, a.speaker, a.title, a.where, a.date]);
+
+  // The button, the "card has changed" note and the line under the finder, from the state above.
+  function captionUi() {
     const btn = $('qc-caption-btn');
-    btn.disabled = true; btn.textContent = 'Writing…';
+    btn.disabled = !!caption.flying;
+    btn.textContent = caption.flying ? 'Writing…' : (caption.key ? 'Write the caption again' : 'Write caption for X');
+    $('qc-caption-result').style.opacity = caption.flying ? '0.45' : '';
+    const changed = !!caption.key && !caption.flying && cardMode() && captionKey(captionAsk()) !== caption.key;
+    $('qc-caption-stale').style.display = changed ? 'block' : 'none';
+
+    const line = $('qc-caption-status');
+    line.textContent = '';
+    line.hidden = !caption.state;
+    line.className = 'finder-status' + (caption.state === 'done' ? ' ok' : caption.state === 'failed' ? ' warn' : '');
+    if (caption.state === 'writing') {
+      line.textContent = 'Writing the caption for X…';
+    } else if (caption.state === 'done') {
+      const shown = !$('photo-preview-card').hidden;
+      line.appendChild(document.createTextNode(shown ? '✓ Caption written. It is under the card, ready to post. '
+                                                     : '✓ Caption written. It shows under the card once a photo is in.'));
+      if (shown) {
+        line.appendChild(el('button', { class: 'link-btn', type: 'button',
+          onclick: () => $('qc-caption-result').scrollIntoView({ behavior: 'smooth', block: 'center' }) }, 'Show it'));
+      }
+    } else if (caption.state === 'failed') {
+      line.appendChild(document.createTextNode('The caption didn\'t come through. ' + caption.why + ' '));
+      line.appendChild(el('button', { class: 'link-btn', type: 'button', onclick: () => writeCaption(false) }, 'Try again'));
+    }
+  }
+
+  function clearCaption() {
+    caption.seq++; caption.flying = 0; caption.key = ''; caption.state = '';
+    $('qc-caption-result').style.display = 'none';
+    $('qc-caption-output').textContent = '';
     $('qc-caption-error').style.display = 'none';
-    try {
-      const resp = await fetch('/caption', { method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ quote, speaker, title: s.title.trim(), where: s.where.trim(), date: prettyDate(), kind: s.mode }) });
-      const data = await resp.json();
-      if (data.error) throw new Error(data.error);
-      $('qc-caption-output').textContent = data.result;
-      $('qc-caption-output').dataset.format = reported ? 'Reported card' : 'Quote card';
+    captionUi();
+  }
+
+  function showCaption(data, key, kind) {
+    const out = $('qc-caption-output');
+    // The same caption already on screen stays as it is, "Posted" mark included.
+    const same = out.textContent === data.result && $('qc-caption-result').style.display === 'block';
+    caption.key = key; caption.state = 'done';
+    $('qc-caption-error').style.display = 'none';
+    if (!same) {
+      out.textContent = data.result;
+      out.dataset.format = kind === 'reported' ? 'Reported card' : 'Quote card';
       $('qc-caption-chars').textContent = data.result.length + ' / 280 chars';
       showNote('qc-caption-note', data.note);
       showWarnings('qc-caption-warnings', data.warnings);
       $('qc-caption-result').style.display = 'block';
       afterResult('qc-caption-output', 'qc-caption-warnings');
+    }
+    captionUi();
+  }
+
+  // auto = the tool is writing it unasked. Then a caption already written for exactly this card
+  // is reused, and a card that has no words yet simply gets no caption. Pressed by hand, a new
+  // one is always written.
+  async function writeCaption(auto) {
+    if (!cardMode()) return;
+    const ask = captionAsk();
+    if (!ask.quote || !ask.speaker) {
+      if (auto) clearCaption();
+      else alert(ask.kind === 'reported' ? 'Add the headline and who said it first.' : 'Add the quote and who said it first.');
+      return;
+    }
+    const key = captionKey(ask), seq = ++caption.seq;
+    const had = auto ? caption.made.get(key) : null;
+    if (had) { caption.flying = 0; showCaption(had, key, ask.kind); return; }
+    caption.flying = seq; caption.state = 'writing';
+    $('qc-caption-error').style.display = 'none';
+    captionUi();
+    try {
+      const resp = await fetch('/caption', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(ask) });
+      let data;
+      try { data = await resp.json(); } catch (x) { throw new Error('The server gave no answer. Wait a moment and try again.'); }
+      if (seq !== caption.seq) return;             // the card moved on while this was being written
+      if (data.error) throw new Error(data.error);
+      caption.flying = 0;
+      caption.made.set(key, data);
+      showCaption(data, key, ask.kind);
     } catch (e) {
+      if (seq !== caption.seq) return;
+      caption.flying = 0; caption.state = 'failed'; caption.why = e.message;
       $('qc-caption-error').textContent = 'Error: ' + e.message;
       $('qc-caption-error').style.display = 'block';
-    } finally {
-      btn.disabled = false; btn.textContent = 'Write caption for X';
+      captionUi();
     }
-  };
+  }
+  window.writeCardCaption = () => writeCaption(false);
 
   document.addEventListener('DOMContentLoaded', () => {
     if (!$('tab-photo')) return;
@@ -965,7 +1051,7 @@
       redraw();
     });
     [['photo-credit', 'credit'], ['photo-place', 'place'], ['photo-date', 'date'], ['photo-caption', 'caption']].forEach(([id, key]) => {
-      $(id).addEventListener('input', e => { s[key] = e.target.value; redraw(); });
+      $(id).addEventListener('input', e => { s[key] = e.target.value; redraw(); if (key === 'date') captionUi(); });
     });
     $('photo-caption').addEventListener('input', e => { $('photo-caption-count').textContent = e.target.value.length + ' / 90'; });
     $('photo-size').addEventListener('input', e => { s.size = +e.target.value; $('photo-size-val').textContent = s.size + '%'; redraw(); });
@@ -975,7 +1061,7 @@
     bindSeg('qc-size-row', 'cardSize');
     bindSeg('qc-panel-row', 'panel');
     [['qc-quote', 'quote'], ['qc-speaker', 'speaker'], ['qc-title', 'title'], ['qc-where', 'where'], ['qc-headline', 'headline']].forEach(([id, key]) => {
-      $(id).addEventListener('input', e => { s[key] = e.target.value; redraw(); });
+      $(id).addEventListener('input', e => { s[key] = e.target.value; redraw(); captionUi(); });
     });
     $('qc-headline').addEventListener('input', e => {
       $('qc-headline-count').textContent = e.target.value.length + ' / 160';
@@ -985,7 +1071,11 @@
       $('qc-headline-check').style.display = marks ? 'block' : 'none';
     });
     // Switching card type by hand: refresh the finder's advice for the new type.
-    $('photo-mode-row').addEventListener('click', () => { if (finder.last && cardMode()) showFinder(finder.last); });
+    $('photo-mode-row').addEventListener('click', () => {
+      if (finder.last && cardMode()) showFinder(finder.last);
+      // The caption follows the card, once Find has run or a caption exists.
+      if (cardMode() && (finder.last || caption.key || caption.flying)) writeCaption(true);
+    });
     $('qc-quote').addEventListener('input', e => {
       const n = cleanQuote(e.target.value).length;
       $('qc-quote-count').textContent = n + ' characters' + (n > 220 ? ' · long for a card, aim for under 220' : '');
